@@ -241672,5 +241672,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81669",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La Sinfónica de Entre Ríos se presentó a sala llena en el marco del Ficer",
+    "fecha": "2026-11-29",
+    "link": "https://portal.entrerios.gov.ar/noticias/81669",
+    "texto_original": "En el marco del Festival Internacional de Cine de Entre Ríos (Ficer), este viernes se realizó la proyección del clásico de Charles Chaplin Tiempos Modernos junto a la Orquesta Sinfónica provincial, organismo dependiente de la Secretaría de Cultura. La función, bajo la dirección de Luis Gorelik y con entrada libre y gratuita, colmó el Centro Provincial de Convenciones (CPC) de Paraná.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-29T21:55:44Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81668",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Habrá una capacitación sobre la Boleta Única de Papel para personas sordas y con hipoacusia",
+    "fecha": "2026-11-29",
+    "link": "https://portal.entrerios.gov.ar/noticias/81668",
+    "texto_original": "El Gobierno de Entre Ríos realizará una capacitación sobre la Boleta Única de Papel (BUP) destinada a personas sordas y con hipoacusia. La actividad se lleva adelante bajo la coordinación del Ministerio de Gobierno y Trabajo, junto con el Instituto Provincial de Discapacidad (Iprodi).",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-29T21:55:44Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
