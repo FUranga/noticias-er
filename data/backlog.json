@@ -241714,5 +241714,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "goberer-81681",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobierno provincial aplicó una sanción histórica de más de 32 millones de pesos a Concepción del Uruguay por el manejo deficiente del relleno sanitario",
+    "fecha": "2026-11-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/81681",
+    "texto_original": "En ejercicio de las facultades de control y fiscalización que le otorga la Ley Provincial Nº 10.311, el Gobierno de Entre Ríos, a través de la Secretaría de Ambiente del Ministerio de Desarrollo Económico, aplicó una multa de más de 32 millones de pesos a la municipalidad de Concepción del Uruguay por graves irregularidades ambientales y operativas en el relleno sanitario ubicado sobre la ruta provincial Nº 42.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-30T13:25:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81679",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Continúan las acciones de control y prevención en el parque natural provincial Islas y Canales Verdes del Río Uruguay",
+    "fecha": "2026-11-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/81679",
+    "texto_original": "En el marco del despliegue territorial que lleva adelante el Gobierno de Entre Ríos para el resguardo de sus áreas naturales protegidas, continúan las acciones de monitoreo y fiscalización en el parque natural provincial Islas y Canales Verdes del Río Uruguay.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-30T13:25:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81678",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Desarrollo Humano acompañó la conformación de una nueva Asociación Civil dedicada a la prevención de la anafilaxia",
+    "fecha": "2026-11-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/81678",
+    "texto_original": "La provincia acompañó la formalización de la Asociación Civil de Anafilaxia Matías Colaprete E.R., bajo el programa Acompañamiento a las Organizaciones Sociales del Ministerio de Desarrollo Humano. Obtener la personería jurídica les permitirá acceder a programas estatales y articular con diversos organismos para impulsar la concientización, el diagnóstico temprano y la respuesta ante esta reacción alérgica grave.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-30T13:25:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81677",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Continúa el monitoreo de la situación hídrica y se prevé alerta amarilla para el martes por la tarde",
+    "fecha": "2026-11-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/81677",
+    "texto_original": "El Gobierno de Entre Ríos continúa con el monitoreo permanente de la situación hídrica y meteorológica en el territorio provincial. Según el informe de Defensa Civil, este lunes la situación meteorológica en toda la provincia es verde, pero para el martes a la tarde se emitió una alerta amarilla por tormentas para los departamentos  Diamante, La Paz, Nogoyá, Paraná y Villaguay. Se registran personas evacuadas y autoevacuadas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-11-30T13:25:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
