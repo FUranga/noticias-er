@@ -241700,5 +241700,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-estudiantes-entrerrianos-fueron-distinguidos-en-el-concurso-nacional-de-dibujo-y-literatura-del-comite-olimpico-argentino",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "Estudiantes entrerrianos fueron distinguidos en el Concurso Nacional de Dibujo y Literatura del Comité Olímpico Argentino",
+    "fecha": "2026-11-29",
+    "link": "https://cge.entrerios.gov.ar/2026/11/estudiantes-entrerrianos-fueron-distinguidos-en-el-concurso-nacional-de-dibujo-y-literatura-del-comite-olimpico-argentino/",
+    "texto_original": "Alumnos de escuelas de Entre Ríos fueron reconocidos en la edición 2026 del Concurso Nacional de Dibujo y Literatura del Comité Olímpico Argentino (COA), una iniciativa que convoca a estudiantes de todo el país a expresar, a través del arte y la escritura, los valores del deporte y el olimpismo.\n\n \n\nEn el Concurso de Dibujo, Emma Martina Ramírez Welsch, de 11 años, alumna de la Escuela N° 168 Mendoza de Jornada Completa, de María Grande, obtuvo el tercer premio en la categoría de 9 a 12 años, con una obra sin título.\n\n \n\nEn la categoría de 13 a 16 años, Kiara Jennifer Ailen Cabrera, de 14 años, estudiante de la Escuela de Educación Técnica N° 34 General Enrique Mosconi, también de María Grande, recibió el tercer premio por su trabajo Jugamos juntos y crecemos juntos.\n\n \n\nPor su parte, en el Concurso de Literatura, Martina Cardozo, de 17 años, alumna de la Escuela de Educación Agrotécnica N° 37 Antonio Galli, obtuvo una Mención Especial en la categoría de 17 a 19 años por su relato Una misma melodía.\n\n \n\nLa ceremonia de premiación se realizó en la sede del Comité Olímpico Argentino, en la Ciudad Autónoma de Buenos Aires, en el marco de la Gala Anual de Cultura y Legado Olímpico. Los estudiantes distinguidos con premios recibieron medallas y diplomas, mientras que las menciones especiales serán reconocidas con diplomas enviados por correo.\n\n \n\nEl acto contó con la presencia del presidente del COA, Mario Moccia, y de la vicepresidenta primera, Alicia Masoni de Morea. Al dirigirse a los presentes, Moccia expresó su alegría por recibir a los ganadores del certamen: “Estamos felices de que estén acá los ganadores del concurso, todos ustedes que resultaron elegidos después de haber trabajado mucho representando a su escuela, a su provincia, y contento de que hoy puedan estar acá para recibir un reconocimiento y que nos sigan en esta propuesta”.\n\n \n\nDurante el encuentro, deportistas olímpicos de distintas disciplinas y generaciones fueron los encargados de entregar las medallas y los diplomas a los jóvenes galardonados.\n\n \n\nPor su parte, María Julia Garisoain destacó el alcance federal de la iniciativa y señaló: “El Concurso Nacional de Dibujo y Literatura de la Comisión de Cultura y Legado Olímpico sigue llegando a las aulas de cada provincia, para que chicos y chicas de distintos puntos del país puedan imaginar con un lápiz en la mano lo que significa ser olímpico y hacer que la cultura olímpica viaje, se comparta y eche raíces. En esta edición se recibieron 664 obras -524 dibujos y 140 trabajos de literatura- de 92 colegios de 17 provincias, con participación de niñas, niños y adolescentes de 6 a 16 años”.\n\n \n\nDe esta manera, los estudiantes entrerrianos se destacaron en una convocatoria nacional que promueve la creatividad, la expresión artística y literaria y la transmisión de los valores olímpicos entre las nuevas generaciones.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-11-30T03:49:39Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
   }
 ]
