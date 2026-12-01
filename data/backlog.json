@@ -243439,5 +243439,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "stjer-272338",
+    "fuente": "Superior Tribunal de Justicia de Entre Ríos",
+    "titulo": "",
+    "fecha": "2026-12-01",
+    "link": "https://www.jusentrerios.gov.ar/2026/12/272338/",
+    "texto_original": ".",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-01T11:59:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
