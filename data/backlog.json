@@ -245053,5 +245053,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "empresa-eriochem-eriochem-participara-en-el-simposio-internacional-nanoinnovate-2026",
+    "fuente": "eriochem",
+    "titulo": "Eriochem participará en el Simposio Internacional NanoInnovate 2026",
+    "fecha": "2026-12-01",
+    "link": "https://eriochem.com.ar/eriochem-participara-en-el-simposio-internacional-nanoinnovate-2026/",
+    "texto_original": "La entrada \nEriochem participará en el Simposio Internacional NanoInnovate 2026\n se publicó primero en \nERIOCHEM SA\n.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-02T11:27:27Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
   }
 ]
