@@ -244097,5 +244097,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "iapv-3368",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "IAPV licitó la construcción de un complejo habitacional en Paraná",
+    "fecha": "2026-12-01",
+    "link": "https://iapv.gob.ar/seccion/noticias/3368/iapv-licito-la-construccion-de-un-complejo-habitac",
+    "texto_original": "El acto licitatorio fue encabezado por el presidente del IAPV, Manuel Schönhals, y contó con la certificación del escribano delegado de la Escribanía Mayor de Gobierno, Sebastián Ibarra. También estuvieron presentes representantes de las empresas oferentes y personal técnico del organismo.\nEl proyecto contempla la construcción de 24 viviendas, siete locales comerciales u oficinas y 27 unidades complementarias destinadas a cocheras. La obra cuenta con un presupuesto oficial superior a los 2.997 millones de pesos y un plazo de ejecución de 24 meses corridos.\nEl complejo estará conformado por dos tiras edilicias desarrolladas en planta baja y dos niveles superiores. Incluirá unidades habitacionales de uno y dos dormitorios, locales comerciales, espacios comunes y cocheras.\nDel total de viviendas, seis serán de un dormitorio y 16 de dos dormitorios. Entre estas últimas, dos estarán destinadas a situaciones especiales y contarán con los accesorios y elementos adaptados necesarios para responder a sus requerimientos específicos.\nLa propuesta incorpora un modelo de densificación y aprovechamiento del suelo urbano, diferente al de los tradicionales conjuntos de viviendas individuales en planta baja, que históricamente han representado una parte significativa de la producción habitacional del Instituto.\nEl terreno donde se desarrollará el emprendimiento es propiedad del IAPV, lo que permite aprovechar el patrimonio inmobiliario del organismo para impulsar nuevos proyectos destinados a las familias entrerrianas.\nPara la ejecución de los trabajos se presentaron cinco propuestas económicas: Alto Sur SA, que ofertó 2.488.261.205 millones de pesos; L y C Construcciones SA, que cotizó 2.903.751.777,35 millones de pesos; Traza SA, que presupuestó 3.139.616.865,23 millones de pesos; Caballi SA, con una oferta de 3.630.883.752,48 millones de pesos; y Cimbra Constructora SA, que propuso 3.484.720.093,36 millones de pesos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-02T00:45:29Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "iapv-3367",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "Trabajan para la entrega de 48 viviendas en Federal",
+    "fecha": "2026-12-01",
+    "link": "https://iapv.gob.ar/seccion/noticias/3367/trabajan-para-la-entrega-de-48-viviendas-en-federa",
+    "texto_original": "Al respecto, Schönhals remarcó la importancia de este proyecto para la provincia y afirmó que \"la decisión política del gobernador Rogelio Frigerio de asumir el compromiso financiero para completar estas viviendas es crucial, no solo para mejorar la calidad de vida de las familias entrerrianas, sino también para reactivar la economía local y generar empleo\".\nEn ese sentido, valoró que \"la vivienda es la máxima protección que una persona tiene para sí y para sus hijos\". Además, señaló que estas acciones demuestran que \"estamos en el camino que nos ha encomendado el Gobierno provincial\".\nPor su parte, la intendenta Oviedo señaló que se iniciaron las obras de nexo necesarias para concretar la entrega del grupo habitacional de 48 viviendas, destinadas a docentes, personal policial y trabajadores municipales, incluidas en el programa Primero Tu Casa.\nLa jefa comunal subrayó \"el trabajo articulado entre el Gobierno provincial y los gobiernos locales\" y sostuvo que este enfoque permite que más habitantes puedan cumplir el sueño de tener un techo propio.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-02T00:45:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
