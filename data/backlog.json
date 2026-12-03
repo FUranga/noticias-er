@@ -246672,5 +246672,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "dpver-realizan-controles-de-carga-en-rutas-del-sur-entrerriano",
+    "fuente": "Dirección Provincial de Vialidad de Entre Ríos",
+    "titulo": "Realizan controles de carga en rutas del sur entrerriano",
+    "fecha": "2026-12-02",
+    "link": "https://www.dpver.gov.ar/2026/12/02/realizan-controles-de-carga-en-rutas-del-sur-entrerriano/",
+    "texto_original": "El gobierno, por intermedio de Vialidad y la Policía de Entre Ríos, lleva adelante controles de carga a vehículos de tránsito pesado en rutas del departamento Islas del Ibicuy.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-03T09:33:45Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "dpver-se-trabaja-en-la-mejora-de-la-ruta-provincial-no-37-en-el-departamento-san-salvador",
+    "fuente": "Dirección Provincial de Vialidad de Entre Ríos",
+    "titulo": "Se trabaja en la mejora de la ruta provincial Nº 37 en el departamento San Salvador",
+    "fecha": "2026-12-02",
+    "link": "https://www.dpver.gov.ar/2026/12/02/se-trabaja-en-la-mejora-de-la-ruta-provincial-no-37-en-el-departamento-san-salvador/",
+    "texto_original": "Vialidad Provincial continua con la Etapa II de las seis regiones para el cuidado de la red vial de la provincia. La agenda vial de la semana prosigue con los trabajos pertenecientes a la Etapa II de la Región 2 en la ruta provincial 37, tramo acceso al basural y Estación Maisuls, en el departamento San Salvador.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-03T09:33:45Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "dpver-comenzo-la-etapa-ii-de-provision-y-transporte-de-brosa-y-ripio-con-nuevas-maquinarias",
+    "fuente": "Dirección Provincial de Vialidad de Entre Ríos",
+    "titulo": "Comenzó la Etapa II de Provisión y Transporte de brosa y ripio con nuevas maquinarias",
+    "fecha": "2026-12-02",
+    "link": "https://www.dpver.gov.ar/2026/12/02/comenzo-la-etapa-ii-de-provision-y-transporte-de-brosa-y-ripio-con-nuevas-maquinarias/",
+    "texto_original": "Esta semana comenzó la Etapa II del programa de Provisión y Transporte de brosa y ripio, que contempla trabajos en seis regiones de la provincia, con el objetivo de mejorar las condiciones de transitabilidad de la red vial.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-03T09:33:45Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
