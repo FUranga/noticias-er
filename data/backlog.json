@@ -248486,5 +248486,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "dpver-concurso-de-precios-04-26",
+    "fuente": "Dirección Provincial de Vialidad de Entre Ríos",
+    "titulo": "CONCURSO DE PRECIOS 04/26",
+    "fecha": "2026-12-03",
+    "link": "https://www.dpver.gov.ar/2026/12/03/concurso-de-precios-04-26/",
+    "texto_original": "OBRA: CONSTRUCCIÓN DE OBRAS DE ARTES DEL DEPARTAMENTO PARANÁ Y DIAMANTE. PRESUPUESTO OFICIAL: PESOS CUATROCIENTOS NOVENTA Y CUATRO MILLONES TRESCIENTOS VEINTE MIL CIENTO TREINTA Y NUEVE CON SESENTA Y TRES CENTAVOS ($494.320.139,63). PLAZO DE EJECUCIÓN: DOCE (12) meses. CAPACIDAD DE CONTRATACIÓN MÍNIMA: no debe ser inferior a la suma de PESOS CUATROCIENTOS NOVENTA Y CUATRO […]",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-04T07:00:08Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
