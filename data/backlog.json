@@ -248682,5 +248682,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "iapv-3369",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "El IAPV presentó en Seguí y Aranguren el nuevo procedimiento para la adjudicación de viviendas",
+    "fecha": "2026-12-03",
+    "link": "https://iapv.gob.ar/seccion/noticias/3369/el-iapv-presento-en-segui-y-aranguren-el-nuevo-pro",
+    "texto_original": "Al respecto, Schönhals señaló que el organismo lleva adelante una nueva modalidad de adjudicación y venta de viviendas, más justa y transparente, orientada a que los ahorros genuinos de los particulares se destinen al acceso a la primera vivienda. De esta manera, se busca contribuir a un sistema solidario que permita que más entrerrianos accedan a una solución habitacional.\nLa nueva modalidad permite que los aspirantes incluidos en el padrón de beneficiarios puedan acceder a una unidad habitacional mediante una oferta económica, como alternativa al tradicional sistema de sorteo.\nDurante los encuentros, Schönhals también se refirió a las distintas líneas de trabajo que lleva adelante el organismo, entre ellas la construcción de viviendas en diferentes localidades, la generación de lotes con servicios e infraestructura y los créditos hipotecarios IAPV Raíces, destinados a la construcción y ampliación de viviendas. Asimismo, presentó la línea de financiamiento acordada entre el IAPV y el Banco de Entre Ríos, que permitirá subsidiar dos puntos de la tasa de interés de los créditos hipotecarios destinados a la adquisición de una vivienda única.\nEn Seguí se construyen 39 viviendas en el marco del programa Ahora Tu Hogar, que registran un avance superior al 60 por ciento. Por su parte, en Aranguren, los trabajos presentan un avance del 81 por ciento. Ambas obras cuentan con financiamiento provincial.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-04T10:48:00Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
