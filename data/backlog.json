@@ -249945,5 +249945,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81801",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La provincia ejecuta la apertura de cortes en un terraplén irregular que afecta el escurrimiento natural del agua en el sur entrerriano",
+    "fecha": "2026-12-04",
+    "link": "https://portal.entrerios.gov.ar/noticias/81801",
+    "texto_original": "La intervención, dispuesta por el Consejo Regulador del Uso de Fuentes de Agua de Entre Ríos (Corufa), busca restablecer el escurrimiento del arroyo Viraguay hacia el río Gualeguay. El terraplén, de unos 50 kilómetros de extensión, provoca anegamientos que perjudican a alrededor de 100.000 hectáreas de campos vecinos. La medida llevaba más de 20 años sin concretarse.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-05T01:13:16Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81800",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos presentó el proyecto del primer Convenio Colectivo de Trabajo para la Administración Pública",
+    "fecha": "2026-12-04",
+    "link": "https://portal.entrerios.gov.ar/noticias/81800",
+    "texto_original": "El gobernador Rogelio Frigerio presentó el primer régimen laboral del Escalafón General, a 20 años de la sanción de la Ley N° 9.755. Incluye ampliación de derechos, actualización del sistema de licencias, carrera administrativa, bienestar laboral y adaptación a los cambios tecnológicos. \"Es probablemente este convenio colectivo el más moderno de la Argentina. Vamos a respetar la carrera administrativa\", remarcó el mandatario.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-05T01:13:16Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81798",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Blanzaco acompañó un operativo sanitario en zonas de islas y destacó la importancia de la presencia del Estado en el territorio",
+    "fecha": "2026-12-04",
+    "link": "https://portal.entrerios.gov.ar/noticias/81798",
+    "texto_original": "El ministro de Salud, Daniel Blanzaco, participó de un abordaje territorial junto al equipo del Hospital Paranacito, que recorre periódicamente los parajes isleños para garantizar controles, atención y seguimiento de la población. Para llegar hasta las familias, el equipo recorrió durante casi tres horas el trayecto de ida por vía fluvial y otras tres para regresar.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-05T01:13:16Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81797",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos amplía los créditos hipotecarios para el sector público y privado",
+    "fecha": "2026-12-04",
+    "link": "https://portal.entrerios.gov.ar/noticias/81797",
+    "texto_original": "El gobernador Rogelio Frigerio participó de la jornada provincial El crédito hipotecario como política habitacional en Entre Ríos, organizada por el Instituto Autárquico de Planeamiento y Vivienda (IAPV) y el Banco de Entre Ríos. Durante el encuentro, se firmaron los primeros créditos hipotecarios con tasa subsidiada para empleados públicos provinciales y se anunció la extensión del beneficio a trabajadores del sector privado. \"Queremos alcanzar a toda la población con beneficios, subsidios y crédito hipotecario para que sea una política de Estado en nuestra provincia\", manifestó el mandatario.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-05T01:13:16Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
