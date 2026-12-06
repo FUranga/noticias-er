@@ -250715,5 +250715,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81816",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La situación meteorológica es verde para Entre Ríos y el gobierno continúa con el monitoreo permanente",
+    "fecha": "2026-12-06",
+    "link": "https://portal.entrerios.gov.ar/noticias/81816",
+    "texto_original": "El Gobierno de Entre Ríos continúa con el monitoreo permanente de la situación hídrica y meteorológica, y según el informe de Defensa Civil, este domingo es verde la situación meteorológica en toda la provincia. Se registran personas evacuadas y autoevacuadas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-06T21:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81815",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Continúa el Ciclo de Jóvenes Directores y Solistas de la Sinfónica de Entre Ríos en La Vieja Usina",
+    "fecha": "2026-12-06",
+    "link": "https://portal.entrerios.gov.ar/noticias/81815",
+    "texto_original": "La Orquesta Sinfónica de Entre Ríos brindará el segundo concierto del Ciclo de Jóvenes Directores y Solistas el sábado 12 de diciembre a las 20 en el Centro Cultural La Vieja Usina (Matorras 861, Paraná). Organiza la Secretaría de Cultura de Entre Ríos, con el auspicio del Centro de Ojos Dr. Lódolo y el Howard Johnson Plaza Resort & Casino Mayorazgo. La entrada es libre y gratuita, con acceso por orden de llegada.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-06T21:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81814",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Miles de alumnos aprendieron a nadar con el programa Entrerrianada del CGE",
+    "fecha": "2026-12-06",
+    "link": "https://portal.entrerios.gov.ar/noticias/81814",
+    "texto_original": "A través del programa Entrerrianada, miles de estudiantes de la provincia disfrutaron clases de natación en la hora de Educación Física. La propuesta del Consejo General de Educación (CGE) se desarrolla mediante un trabajo articulado entre escuelas, Centros de Educación Física, clubes, natatorios y complejos termales.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-06T21:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
