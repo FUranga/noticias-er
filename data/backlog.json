@@ -250771,5 +250771,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81819",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos consolida su programa de prevención contra incendios forestales en la costa del río Uruguay",
+    "fecha": "2026-12-07",
+    "link": "https://portal.entrerios.gov.ar/noticias/81819",
+    "texto_original": "De cara al inicio de la temporada estival 2026/2027,  se concretó en Ubajay un encuentro de coordinación para fijar estrategias de prevención y combate rápido en la costa del río Uruguay. Lo hizo el gobieno provincial, a través del Plan de Manejo del Fuego.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-07T12:15:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81818",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Dos proyectos de la escuela Meyer representarán a Entre Ríos en la Olimpíada Nacional de ETP",
+    "fecha": "2026-12-07",
+    "link": "https://portal.entrerios.gov.ar/noticias/81818",
+    "texto_original": "eDos trabajos de las especialidades Construcciones y Electromecánica de la Escuela de Educación Técnica (EET) N° 45 Félix Bourren Meyer, de San Salvador, fueron seleccionados para representar a Entre Ríos en la instancia nacional de la Olimpíada de Educación Técnico Profesional 2026.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-07T12:15:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81817",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos formó parte del III Congreso Internacional de Salud Pública",
+    "fecha": "2026-12-07",
+    "link": "https://portal.entrerios.gov.ar/noticias/81817",
+    "texto_original": "El Ministerio de Salud de Entre Ríos participó en el III Congreso Internacional de Salud Pública, organizado por la Asociación Argentina de Salud Pública junto a la Universidad Nacional de Rosario. Presentaron sus experiencias en terreno el Centro Regional de Referencia Dr. Gerardo Domagk; los centros de salud Puerto Viejo de Paraná y Caseros de la localidad homónima y La Bisagra, radio abierta y andariega del Hospital Escuela de Salud Mental de Paraná.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-07T12:15:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
