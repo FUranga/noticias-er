@@ -250813,5 +250813,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81821",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Iniciaron las capacitaciones de escribanos para el plan de Regularización Dominial",
+    "fecha": "2026-12-07",
+    "link": "https://portal.entrerios.gov.ar/noticias/81821",
+    "texto_original": "Se iniciaron las jornadas de capacitación destinadas a escribanos regularizadores en el marco de la implementación de la ley Pierri. La iniciativa del gobierno provincial, junto al Colegio de Escribanos de Entre Ríos, busca brindar seguridad jurídica, ordenar la situación patrimonial y otorgar títulos definitivos de propiedad a más de 70.000 familias en todo el territorio entrerriano.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-08T02:23:03Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81820",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Frigerio recibió al embajador de Países Bajos y dialogaron sobre energía y oportunidades comerciales",
+    "fecha": "2026-12-07",
+    "link": "https://portal.entrerios.gov.ar/noticias/81820",
+    "texto_original": "El gobernador Rogelio Frigerio se reunió con el embajador de Países Bajos en Argentina, SE Mauritz Wilhelmus Verheijden, con quien intercambió experiencias en materia energética y analizó oportunidades de cooperación y desarrollo comercial entre la provincia y ese país, en el marco del acuerdo entre el Mercosur y la Unión Europea.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-08T02:23:03Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
