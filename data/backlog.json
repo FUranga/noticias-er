@@ -250883,5 +250883,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "goberer-81823",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El Copnaf acompañó a las Familias de Abrigo en una jornada de intercambio de experiencias y balance anual",
+    "fecha": "2026-12-08",
+    "link": "https://portal.entrerios.gov.ar/noticias/81823",
+    "texto_original": "En el marco del programa provincial Familias de Abrigo, el Consejo Provincial del Niño, el Adolescente y la Familia (Copnaf) realizó un encuentro de cierre de año con las familias que brindan cuidados temporales a niñas y niños durante sus primeros años de vida.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-08T13:28:20Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81822",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La producción orgánica de Entre Ríos ya logró reconocimiento de impacto nacional",
+    "fecha": "2026-12-08",
+    "link": "https://portal.entrerios.gov.ar/noticias/81822",
+    "texto_original": "Por sus políticas públicas de fortalecimiento del sector en acuerdo con productores, municipios, organismos e instituciones, la provincia fue distinguida durante la entrega de Premios Argentina Orgánica 2026.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-08T13:28:20Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
