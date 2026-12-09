@@ -251051,5 +251051,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81826",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Se realizó una jornada para promover la innovación en la secundaria",
+    "fecha": "2026-12-08",
+    "link": "https://portal.entrerios.gov.ar/noticias/81826",
+    "texto_original": "En el marco del programa Red Secundarias Innovadoras, se realizó un nuevo encuentro de formación en la escuela Nº 3 de Innovación de Villaguay, organizado por el Consejo General de Educación (CGE), a través de la Dirección de Educación Secundaria. La actividad contó con la participación de 45 docentes y tuvo como eje la innovación en las prácticas educativas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-09T00:14:06Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81825",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Hay seis departamentos con alerta por tormentas y mañana se extenderá a toda la provincia",
+    "fecha": "2026-12-08",
+    "link": "https://portal.entrerios.gov.ar/noticias/81825",
+    "texto_original": "El gobierno provincial mantiene el monitoreo permanente de la situación hídrica y meteorológica. Según el informe de este martes, los departamentos Gualeguay, Nogoyá, Tala, Victoria, Concepción del Uruguay y Gualeguaychú serán afectados parcialmente por tormentas fuertes con lluvias intensas y ocasional caída de granizo durante la mañana, y el miércoles por la tarde se extenderá alerta amarilla en toda la provincia. Se registran personas evacuadas y autoevacuadas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-09T00:14:06Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81824",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos se suma a la jornada latinoamericana Unidos Donamos Sangre 2026 con una colecta en Colón",
+    "fecha": "2026-12-08",
+    "link": "https://portal.entrerios.gov.ar/noticias/81824",
+    "texto_original": "Entre Ríos participará de la sexta edición de Latinoamérica Unida Dona Sangre (LUDS 2026), una iniciativa promovida por el Grupo Cooperativo Iberoamericano de Medicina Transfusional (Gciamt) y la Dirección Nacional de Sangre, que se desarrolla de manera simultánea en distintos países de la región. En este marco, se realizará una colecta externa de sangre en la ciudad de Colón.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-09T00:14:06Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
