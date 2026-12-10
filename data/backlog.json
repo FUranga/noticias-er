@@ -253207,5 +253207,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351648",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial",
+    "fecha": "2026-12-10",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351648/20261210",
+    "texto_original": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial Fecha de Publicacion: 10/12/2026 matrícula N.º 41923, todas con domicilio legal denunciado en la calle Entre Ríos 3269, localidad La Matanza, partido San Justo, provincia de Buenos Aires...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-10T06:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351521",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "BANCO DE LA CIUDAD DE BUENOS AIRES Remate Oficial",
+    "fecha": "2026-12-09",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351521/20261209",
+    "texto_original": "BANCO DE LA CIUDAD DE BUENOS AIRES Remate Oficial Fecha de Publicacion: 09/12/2026 través del portal https://subastas.bancociudad.com.ar SUBASTAS ONLINE.1- ENTRE RIOS 1824/28, CONSTITUCION, C.A.B.A. Superficie: terreno: 342,60 m2. Exhibición:...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-10T06:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-2421968",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "HONORABLE SENADO DE LA NACIÓN Licitación Pública 12/2026",
+    "fecha": "2026-12-10",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421968/20261210",
+    "texto_original": "HONORABLE SENADO DE LA NACIÓN Licitación Pública 12/2026 Fecha de Publicacion: 10/12/2026 previstas en ampliación de capacidad de disco. Incompatibilidad de algoritmos entre marcas: Los grabadores actuales están diseñados para decodificar y gestionar...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-10T06:32:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
