@@ -254849,5 +254849,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351682",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "MINISTERIO DE JUSTICIA Resolución 601/2026",
+    "fecha": "2026-12-11",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351682/20261211",
+    "texto_original": "MINISTERIO DE JUSTICIA Resolución 601/2026 Fecha de Publicacion: 11/12/2026 RESOL-2026-601-APN-MJ provincias del Chaco, Formosa, Corrientes, Salta, Jujuy, Misiones, Santa Fe, Entre Ríos , Mendoza, San Juan, San Luis, Neuquén, Río Negro, La Pampa, Chubut, Santa...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-11T08:20:24Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351717",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial",
+    "fecha": "2026-12-11",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351717/20261211",
+    "texto_original": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial Fecha de Publicacion: 11/12/2026 matrícula N.º 41923, todas con domicilio legal denunciado en la calle Entre Ríos 3269, localidad La Matanza, partido San Justo, provincia de Buenos Aires...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-11T08:20:24Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-2422120",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "GOBIERNO DE ENTRE RÍOS - UNIDAD EJECUTORA PROVINCIAL Nacional 01/2026",
+    "fecha": "2026-12-11",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422120/20261211",
+    "texto_original": "GOBIERNO DE ENTRE RÍOS - UNIDAD EJECUTORA PROVINCIAL Nacional 01/2026 Fecha de Publicacion: 11/12/2026 Escudos, Casa de Gobierno, Gregorio de la Puente 220 – Paraná – Provincia de Entre Ríos . Contacto: +54 0343 420 7966/67 o prosaf-fida-uep@entrerios.gov.ar Financiamiento:...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-11T08:20:24Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
