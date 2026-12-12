@@ -255283,5 +255283,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "iapv-3372",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito",
+    "fecha": "2026-12-11",
+    "link": "https://iapv.gob.ar/seccion/noticias/3372/se-firmo-el-contrato-para-finalizar-50-viviendas-e",
+    "texto_original": "La firma se realizó en la Escribanía Mayor de Gobierno, con la presencia del presidente del IAPV, Manuel Schönhals; la escribana mayor de Gobierno, Sandra Taborda; y el representante de la empresa constructora Ernesto Ricardo Hornus S.A., Alejandro Agustín Ferrer.\nLos contratos contemplan una inversión total de 2.672.410.361 pesos y un plazo de ejecución de 12 meses corridos, que comenzará a computarse a partir de la firma del acta de inicio de obra.\nEl proyecto contempla la terminación de 50 viviendas ubicadas en la zona centro-noroeste de Villa Paranacito. Las unidades contarán con dos dormitorios, estar-comedor con cocina integrada y baño completo. Cuatro de ellas estarán adaptadas para personas con discapacidad, garantizando condiciones de accesibilidad e inclusión.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-12T02:58:05Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
