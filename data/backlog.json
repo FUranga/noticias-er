@@ -256378,5 +256378,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "goberer-81916",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos recibió a una delegación de ONU Turismo en Villa Elisa",
+    "fecha": "2026-12-13",
+    "link": "https://portal.entrerios.gov.ar/noticias/81916",
+    "texto_original": "La visita técnica reunió a representantes de Ecuador, Brasil, Venezuela y Mauritania, en una agenda de promoción internacional que vinculó al gobierno nacional, la Provincia y el Municipio para mostrar la diversidad de la oferta turística entrerriana.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-13T20:35:01Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81915",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Piedras Blancas: 18 familias recibieron las llaves de sus viviendas",
+    "fecha": "2026-12-13",
+    "link": "https://portal.entrerios.gov.ar/noticias/81915",
+    "texto_original": "El Gobierno de Entre Ríos, a través del Instituto Autárquico de Planeamiento y Vivienda (IAPV), entregó 18 viviendas en Piedras Blancas, en el marco del programa provincial Ahora Tu Hogar.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-13T20:35:01Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
