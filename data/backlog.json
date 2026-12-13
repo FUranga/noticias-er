@@ -256364,5 +256364,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "empresa-haimovich-connection-check-rfjifosu",
+    "fuente": "haimovich",
+    "titulo": "Connection check rfjifosu",
+    "fecha": "2026-12-12",
+    "link": "https://www.grupohaimovich.com.ar/uncategorized/connection-check-rfjifosu/",
+    "texto_original": "Connection check rfjifosutl66nbpw4nlv\n\nreference",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-13T08:19:42Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
   }
 ]
