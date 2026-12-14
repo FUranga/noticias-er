@@ -256560,5 +256560,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81917",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Enersa trabaja para restablecer el suministro eléctrico en Santa Elena",
+    "fecha": "2026-12-13",
+    "link": "https://portal.entrerios.gov.ar/noticias/81917",
+    "texto_original": "En el marco de la tormenta que afectó a la zona, la caída de un rayo sobre la Subestación Transformadora de la localidad ocasionó importantes daños en las instalaciones eléctricas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-14T09:08:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
