@@ -256868,5 +256868,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-llamado-a-concurso-nivel-secundario-cef-n-21-gral-ramirez-diamante-2",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "LLAMADO A CONCURSO NIVEL SECUNDARIO CEF N° 21 GRAL. RAMIREZ – DIAMANTE",
+    "fecha": "2026-12-14",
+    "link": "https://cge.entrerios.gov.ar/2026/12/llamado-a-concurso-nivel-secundario-cef-n-21-gral-ramirez-diamante-2/",
+    "texto_original": "Primer llamado a concurso horas cátedra\n\nEl Centro de Educación Física No 21 “General Ramírez” llama a concurso, conforme a lo\n\nestablecido en el art. 146 y 147 AP/Reglamento de Concursos, Resolución Ministerial No\n\n783/12 M.T. y sus modificatorias Resol. 2300/22 CGE, en el marco del Acuerdo Paritario,\n\npara cubrir las siguientes horas cátedra de Educación Física destinadas a los siguientes\n\ndeportes:\n\n3 HORAS CÁTEDRA de natación y juegos recreativos (martes y jueves 16:00hs.)\n\nLos aspirantes manifestarán su voluntad de participar, hasta las 8 hs. del jueves 17\n\nde diciembre de 2026, expresando su conformidad en participar a los siguientes\n\ncorreos;secundaria.ef.rioparana@entrerios.edu.ar,cmef21.dm@entrerios.edu.ar y\n\nenviando como archivo adjunto, en formato PDF:\n\nProyecto, DNI, Títulos registrados en CGE, (de ambos lados), antecedentes específicos\n\nculturales y laborales referidos a las horas que desea concursar, y Constancia de\n\nantigüedad en el nivel secundario de SAGE.\n\nLa presentación del Proyecto se hará teniendo en cuenta los siguientes puntos:\n\nCarátula de presentación del Proyecto con los siguientes datos: Nombre y apellido, DNI,\n\nDomicilio, Teléfono, Correo electrónico.\n\nLa presentación del proyecto se hará teniendo en cuenta los puntos a los que hace\n\nreferencia la Resolución 3344/10 CGE a saber:\n\no Denominación del proyecto\n\no Fundamentación y enfoque.\n\no Propósitos generales.\n\no Recorridos y contenidos.\n\no Docente a cargo, perfil docente: PROFESOR EN EDUCACIÓN FÍSICA.\n\no Destinatarios.\n\no Cantidad de horas.\n\no Duración.\n\no Sugerencias metodológicas-estrategias.\n\no Evaluación.\n\no Recursos.\n\no Bibliografía.\n\nTener en cuenta para la conformación de éste, el lugar donde se desarrollarán las\n\nclases, edades, nivel; dìas y horarios establecidos.\n\nLas autoridades evaluadoras elaborarán el acta de evaluación de Proyectos y\n\nAntecedentes, conforme lo normado en art 147 R.C Y R.M No 783/12 M.T, y notificarán a\n\ntravés del correo oficial fecha y hora para la defensa del Proyecto, de cada aspirante, a\n\ntravés de una plataforma virtual, detallando el link para ingresar a la misma. Los\n\naspirantes deberán conectarse en el link respetando la fecha y horario establecido con\n\nuna tolerancia de 10 minutos posteriores al horario convocado. Culminadas las defensas,\n\nse procederá al cierre del acta de evaluación y confección del orden de mérito, el cual\n\nserá informado vía correo oficial a cada uno de los aspirantes, ofreciendo la vacante\n\nconforme el orden de mérito resultante. El adjudicado tendrá 24 hs. hábiles para expresar\n\nsu conformidad a partir del horario de notificación. En caso de no aceptar se continuará\n\ncon el orden de mérito.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-15T07:36:15Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
   }
 ]
