@@ -257788,5 +257788,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "boletinnac-351729",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN Resolución 74/2026",
+    "fecha": "2026-12-14",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351729/20261214",
+    "texto_original": "AGENCIA NACIONAL DE PUERTOS Y NAVEGACIÓN Resolución 74/2026 Fecha de Publicacion: 14/12/2026 RESOL-2026-74-APN-ANPYN#MEC (Puerto de Cáceres-Puerto de Nueva Palmira) suscripto el 26 de junio de 1992 entre la REPÚBLICA ARGENTINA, el ESTADO PLURINACIONAL DE BOLIVIA, la REPÚBLICA...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-15T13:10:05Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351799",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial",
+    "fecha": "2026-12-14",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351799/20261214",
+    "texto_original": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL Aviso Oficial Fecha de Publicacion: 14/12/2026 matrícula N.º 41923, todas con domicilio legal denunciado en la calle Entre Ríos 3269, localidad La Matanza, partido San Justo, provincia de Buenos Aires...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-15T13:10:05Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-351754",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 Resolución General 21/2026",
+    "fecha": "2026-12-14",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351754/20261214",
+    "texto_original": "COMISIÓN ARBITRAL CONVENIO MULTILATERAL DEL 18.8.77 Resolución General 21/2026 Fecha de Publicacion: 14/12/2026 Chaco (Ley 4217-A), provincia del Chubut (Ley XXIV N° 110), provincia de Entre Ríos (Ley 11247), provincia de Formosa (Ley N° 1749), provincia de Jujuy (Ley...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-15T13:10:05Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
