@@ -256882,5 +256882,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "iapv-3375",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "Familias de Concordia recibirán las escrituras de sus viviendas",
+    "fecha": "2026-12-14",
+    "link": "https://iapv.gob.ar/seccion/noticias/3375/familias-de-concordia-recibiran-las-escrituras-de-",
+    "texto_original": "Se trata de vecinos que llevaban décadas esperando el título de propiedad de sus viviendas.\nEl acto fue encabezado por el presidente del IAPV, Manuel Schönhals, junto a la escribana mayor de Gobierno, Sandra Taborda, y el director de la Regional Salto Grande del organismo, Alfonso Sá.\nAl respecto, Schönhals señaló que \"estas escrituras responden al compromiso de la gestión de Rogelio Frigerio con los vecinos que habitan nuestra provincia. Es prioridad del gobernador y de todo su equipo de trabajo contribuir a la tranquilidad que significa para estas familias tener la propiedad de su casa\".\nEl funcionario aseguró que, con la escritura, \"no solo aseguramos el derecho de cada familia, sino que también les brindamos tranquilidad, seguridad jurídica y dignidad. Nos sentimos felices de ser una herramienta para que muchas familias tengan lo que desearon toda la vida: una escritura que puedan dejarles a sus hijos y que les permita decir que son dueños del lugar donde vivieron toda la vida\".\nEn el marco del Programa de Regularización Dominial, el IAPV trabaja de manera conjunta con el Colegio de Agrimensores y el Colegio de Ingenieros Civiles para realizar las mensuras, y con el Colegio de Escribanos y la Escribanía Mayor de Gobierno para avanzar en la escrituración de las viviendas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-15T07:48:57Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "iapv-3374",
+    "fuente": "Instituto Autárquico de Planeamiento y Vivienda de Entre Ríos",
+    "titulo": "Se licitará la terminación de 60 viviendas para Colón",
+    "fecha": "2026-12-14",
+    "link": "https://iapv.gob.ar/seccion/noticias/3374/se-licitara-la-terminacion-de-60-viviendas-para-co",
+    "texto_original": "Las soluciones habitacionales cuentan con un presupuesto oficial de más de 4.328 millones de pesos. La apertura de las ofertas económicas se realizará en la sede del organismo el 16 de febrero, a las 10.\nAl respecto, el presidente del IAPV, Manuel Schönhals, expresó: \"La tranquilidad del techo propio dignifica a la familia y permite a cada uno de sus habitantes proyectar un futuro diferente. Esto es lo que el gobernador Rogelio Frigerio nos pide día a día: multiplicar la presencia y el apoyo del Estado, llevando soluciones habitacionales a cada rincón de nuestro territorio\".\nEl funcionario indicó que el proyecto contempla la terminación de 60 viviendas ubicadas en la zona suroeste de la ciudad de Colón, en el marco del programa provincial Ahora Tu Hogar. Las unidades forman parte de un conjunto habitacional de 72 viviendas que fue ejecutado parcialmente por el Municipio, en el marco de un programa financiado por el Estado nacional. Las viviendas quedaron inconclusas y presentan distintos grados de deterioro en sus componentes constructivos.\nSchönhals destacó que la licitación de estas 60 viviendas representa la última convocatoria para retomar grupos habitacionales inconclusos que recibió la actual gestión al momento de asumir. En ese sentido, recordó que se trata de obras que habían quedado pendientes de ejecución y que formaban parte de distintos programas nacionales, como ocurrió también con los conjuntos habitacionales de Villa Paranacito, Santa Elena, entre otros.\nLos trabajos se desarrollarán en planta baja y contemplan estar-comedor con cocina integrada, entre uno y tres dormitorios, baño completo y lavadero. El prototipo especial contará con baño y cocina adaptados. El plazo de ejecución de las obras será de 12 meses corridos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-15T07:48:57Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
