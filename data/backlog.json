@@ -260148,5 +260148,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-el-cge-aprobo-el-nuevo-compendio-de-titulos-para-inicial-primaria-y-sus-modalidades",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "El CGE aprobó el nuevo compendio de títulos para inicial, primaria y sus modalidades",
+    "fecha": "2026-12-16",
+    "link": "https://cge.entrerios.gov.ar/2026/12/el-cge-aprobo-el-nuevo-compendio-de-titulos-para-inicial-primaria-y-sus-modalidades/",
+    "texto_original": "A través de la resolución 1980, el Consejo General de Educación (CGE) actualizó y unificó en una sola normativa las competencias docentes y perfiles profesionales. La iniciativa se elaboró junto a los gremios, deroga resoluciones anteriores y entrará en vigencia con el listado ordinario N° 193.\n\nEl Consejo General de Educación (CGE) aprobó, mediante la resolución N° 1980, el nuevo Compendio de Competencias de Títulos Exigibles para el desempeño docente en los niveles inicial, primario y sus modalidades -entre las que se incluyen educación especial, jóvenes y adultos, educación física y artística-, unificando y actualizando en un único cuerpo normativo los perfiles profesionales y requisitos vigentes. La disposición deja sin efecto las resoluciones 5026/19 y 0065/20, junto con otras normas dispersas anteriores que databan incluso de las décadas del 70 y 80, y se aplicará a partir de la emisión y puesta en vigencia del listado ordinario N° 193 de ingreso, reingreso, pase, traslado y ascenso hasta director de 4ª categoría de nivel inicial, primario y sus modalidades.\n\nLa actualización es el resultado del trabajo de una Comisión Examinadora creada por la resolución N° 1018/26 e integrada por las distintas direcciones de nivel del CGE, Jurado de Concursos, el Departamento de Homologación y Competencia Docente y representantes de los sindicatos Agmer, AMET, UDA y Sadop, contando con el voto unánime de la Vocalía del organismo para su aprobación final. Asimismo, la normativa establece que la Comisión Examinadora, con participación del CGE, Agmer y AMET, continuará conformada de manera permanente para mantener actualizado el compendio y consolidar un marco ordenado para el acceso a los cargos docentes en toda la provincia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-16T22:12:07Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "cge-el-cge-avanza-en-la-titularizacion-de-mas-de-10-000-horas-catedra-en-el-nivel-secundario-2",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "El CGE avanza en la titularización de más de 10.000 horas cátedra en el nivel secundario",
+    "fecha": "2026-12-15",
+    "link": "https://cge.entrerios.gov.ar/2026/12/el-cge-avanza-en-la-titularizacion-de-mas-de-10-000-horas-catedra-en-el-nivel-secundario-2/",
+    "texto_original": "En lo que constituye una respuesta definitiva a un reclamo histórico del sector educativo provincial, el Gobierno de Entre Ríos, mediante una gestión articulada con el Consejo General de Educación (CGE), anunció el inicio del proceso para la titularización de más de 10.000 horas cátedra correspondientes al nivel secundario y sus distintas modalidades. La medida alcanzará de manera directa a unos 1.500 docentes de toda la provincia.\n\nEste paso representa un hito institucional y retoma una política clave que no se implementaba desde 2020, cuando se fijó el 31 de diciembre de ese año como fecha tope para el último proceso. De este modo, el Ejecutivo provincial avanza hacia la estabilidad laboral del sector, garantizando previsibilidad y el reconocimiento formal de derechos profesionales tras años de postergación.\n\nAl respecto, el presidente del CGE, Carlos Cuenca, destacó la firme voluntad del gobierno provincial para concretar esta iniciativa que mejora la calidad del sistema: “Avanzar con estas titularizaciones es cumplir de forma concreta con una demanda histórica de nuestros docentes. El gobernador Rogelio Frigerio nos encomendó de manera prioritaria ordenar el Estado y dar respuestas que lleven previsibilidad a los trabajadores. La estabilidad laboral de estos 1.500 educadores no solo dignifica su carrera, sino que también fortalece institucionalmente a nuestras escuelas, garantizando la continuidad pedagógica que los entrerrianos necesitan”.\n\nAsimismo, el funcionario remarcó que este logro es el reflejo de una visión integral de la actual administración, enfocada en la escucha activa y la transformación de deudas estructurales en realidades efectivas. “Desde el primer día de gestión, el gobernador Frigerio trazó un norte claro: poner a la educación en el centro del desarrollo de Entre Ríos. Eso significa escuchar y transformar los compromisos asumidos en hechos reales. Desde el Consejo trabajamos con la firme convicción de jerarquizar la tarea docente, construyendo consensos que nos permitan consolidar una educación con más equidad, estabilidad y mejores oportunidades en todo el territorio provincial”, concluyó Cuenca.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-16T22:12:07Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
   }
 ]
