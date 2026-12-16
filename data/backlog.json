@@ -259090,5 +259090,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81985",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Nación reconoció al hospital San Martín de Paraná por su trabajo en procuración de órganos y tejidos",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/81985",
+    "texto_original": "En el marco del Consejo Federal de Salud (Cofesa), la provincia de Entre Ríos recibió una mención especial por el trabajo realizado durante el año en procuración de órganos y tejidos, en reconocimiento a la labor del hospital San Martín de la ciudad de Paraná, que se ubicó entre los 10 hospitales más destacados y con más procesos de procuración en el país.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-16T13:43:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81981",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Frigerio reconoció a los deportistas entrerrianos que participaron de los Juegos Nacionales Evita",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/81981",
+    "texto_original": "El gobernador Rogelio Frigerio participó este martes de la ceremonia de reconocimiento a los deportistas entrerrianos que representaron a la provincia en los Juegos Nacionales Evita, disputados en San Juan y Mar del Plata. La delegación, integrada por 360 representantes, obtuvo el sexto puesto en la clasificación general y recibió la Copa Juego Limpio por los valores deportivos demostrados durante la competencia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-16T13:43:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-81979",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos impulsa la creación de un parque ambiental en el centro-norte provincial",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/81979",
+    "texto_original": "El gobernador Rogelio Frigerio encabezó la firma del Convenio Constitutivo y Estatuto de la Mancomunidad Parque Ambiental del Centro-Norte Entrerriano, una iniciativa que reúne al Gobierno de Entre Ríos, ocho municipios y una comuna para abordar de manera conjunta y sostenible la gestión de los residuos sólidos urbanos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-16T13:43:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
