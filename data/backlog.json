@@ -261286,5 +261286,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82032",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El SMN emitió alerta amarilla para la noche de este jueves y naranja para el viernes por tormentas",
+    "fecha": "2026-12-17",
+    "link": "https://portal.entrerios.gov.ar/noticias/82032",
+    "texto_original": "El Servicio Meteorológico Nacional (SMN) emitió alerta amarilla por tormentas para la noche de este jueves en 12 departamentos de la provincia. Mientras que, para este viernes, rigen alertas de nivel naranja y amarillo que abarcan a todo el territorio entrerriano.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T22:55:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82031",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos Medita 2026 ofrecerá 11 experiencias de bienestar en seis localidades",
+    "fecha": "2026-12-17",
+    "link": "https://portal.entrerios.gov.ar/noticias/82031",
+    "texto_original": "Del 20 al 23 de diciembre, la provincia celebrará la segunda edición de esta iniciativa que promueve la meditación, el yoga y el bienestar integral, con actividades en Paraná, La Paz, Gualeguay, Villa Elisa, Colón y Concordia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T22:55:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82029",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La provincia avanza con obras viales para fortalecer el desarrollo del sector apícola",
+    "fecha": "2026-12-17",
+    "link": "https://portal.entrerios.gov.ar/noticias/82029",
+    "texto_original": "Con la presentación de 13 ofertas, el gobierno provincial llevó adelante la apertura de sobres correspondiente a la licitación de cuatro obras viales en los departamentos Tala, Nogoyá, Paraná y Federal. Las intervenciones permitirán mejorar la conectividad de las zonas productivas y facilitar el acceso a salas de extracción de miel.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T22:55:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
