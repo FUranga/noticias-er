@@ -261328,5 +261328,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-supervision-de-educacion-secundaria-de-jovenes-y-adultos-zona-ix-7",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "Supervisión de Educación Secundaria de Jóvenes y Adultos Zona IX",
+    "fecha": "2026-12-17",
+    "link": "https://cge.entrerios.gov.ar/2026/12/supervision-de-educacion-secundaria-de-jovenes-y-adultos-zona-ix-7/",
+    "texto_original": "La Supervisión de Educación Secundaria de Jóvenes y Adultos Zona IX llama a Concurso de Adjudicación de cargo de Secretario/a, en el marco del Acuerdo Paritario / Reglamento de Concursos Resolución Ministerial Nº 783 M.T. y modificatorias, Resolución 2.300/22 CGE.\n\n \n\n \n\n \n\nInstancia de Convocatoria: PRIMERA\n\n \n\n \n\n \n\nFecha del concurso: Viernes 18 de diciembre de 2026.\n\n \n\n \n\n \n\nHorario del concurso: 19,30 horas.\n\n \n\n \n\n \n\nLugar del Concurso: ESJA N° 59 “Pablo Pizzurno”, ubicada en Quiroz 429, Basavilbaso.\n\n \n\n \n\n \n\n– 1 CARGO DE SECRETARIOA/ DE JÓVENES Y ADULTOS, 3ra Categoría, Escuela Secundaria de Jóvenes y Adultos N° 59 “Pablo Pizzurno”, Turno Noche, Suplente.\n\n \n\n \n\nLos aspirantes deberán presentarse en el lugar y horario indicado con Credencial de Puntaje IMPRESA, DNI y (de corresponder) Constancia de Personal Perteneciente al Establecimiento.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-17T23:13:39Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
   }
 ]
