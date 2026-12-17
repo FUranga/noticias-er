@@ -260176,5 +260176,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "senadoer-habra-asueto-y-receso-administrativo-en-el-senado",
+    "fuente": "Cámara de Senadores de Entre Ríos",
+    "titulo": "Habrá asueto y receso administrativo en el Senado",
+    "fecha": "2026-12-16",
+    "link": "https://www.senadoer.gob.ar/2026/12/habra-asueto-y-receso-administrativo-en-el-senado/",
+    "texto_original": "La vicegobernadora y presidente del Senado, Alicia Aluani, firmó el Decreto N° 236 H.C.S., en línea con el Decreto N° 4467/2026 GOB del Poder Ejecutivo Provincial, que estableció las mismas fechas para la Administración Pública.\n\nLos días de receso de enero se computarán a cuenta de la Licencia Anual Ordinaria de los agentes. Para quienes no tengan días de licencia suficientes para cubrir el receso, las inasistencias se considerarán justificadas. Tanto los días de asueto como los de receso serán inhábiles administrativos, con suspensión de los plazos procedimentales.\n\nLa medida no implica la suspensión total de las funciones de la Cámara. Se deberá establecer una guardia mínima para no afectar la prestación de servicios esenciales. El secretario coordinador del Senado podrá fijar esas guardias, a pedido justificado de los jefes de las dependencias cuyos servicios no puedan interrumpirse. También quedó facultado para suspender, total o parcialmente, el asueto o el receso del personal cuya presencia resulte necesaria, con la compensación correspondiente.\n\nCon esta decisión, el Senado busca ordenar las licencias del personal, administrar los recursos con austeridad y facilitar el encuentro familiar durante las fiestas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T01:06:02Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
