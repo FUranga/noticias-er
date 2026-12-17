@@ -260190,5 +260190,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82005",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobierno provincial ratificó su postura en la conciliación obligatoria con los gremios docentes",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/82005",
+    "texto_original": "En el marco de la audiencia celebrada este miércoles ante el Juzgado del Trabajo Nº 3, el Consejo General de Educación (CGE), a través de su representación legal, ratificó íntegramente su presentación judicial y solicitó que se dé por concluida la instancia de conciliación obligatoria.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T01:57:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82004",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Renovaron autoridades en el Hospital Palma y en la Unidad Ministerial de Programas y Políticas de Salud para las Personas Mayores",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/82004",
+    "texto_original": "El ministro de Salud de Entre Ríos, Daniel Blanzaco, designó a la médica Carina Brasseur a cargo de la dirección del Hospital Geriátrico Dr. Pascual Palma de Paraná. Acto seguido, el director saliente, Esteban Sartore, asumió como coordinador técnico operativo de la Unidad Ministerial de Programas y Políticas para Personas Mayores.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T01:57:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82003",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobernador recorrió una obra clave para el saneamiento de Federal que beneficiará a 9.000 vecinos",
+    "fecha": "2026-12-16",
+    "link": "https://portal.entrerios.gov.ar/noticias/82003",
+    "texto_original": "El gobernador Rogelio Frigerio recorrió los trabajos de la segunda etapa del colector sur de la ciudad de Federal, una obra estratégica que permitirá ampliar el servicio de desagües cloacales y mejorar las condiciones sanitarias y ambientales de distintos barrios, con beneficios para más de 9.000 vecinos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-17T01:57:59Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
