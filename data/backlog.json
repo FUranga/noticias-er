@@ -261342,5 +261342,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "cge-estudiantes-de-la-tecnica-n-1-de-colon-construyeron-bancos-de-madera-para-una-escuela-de-san-jose",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "Estudiantes de la técnica N° 1 de Colón construyeron bancos de madera para una escuela de San José",
+    "fecha": "2026-12-17",
+    "link": "https://cge.entrerios.gov.ar/2026/12/estudiantes-de-la-tecnica-n-1-de-colon-construyeron-bancos-de-madera-para-una-escuela-de-san-jose/",
+    "texto_original": "Estudiantes de 4° año del Ciclo Superior de la escuela de educación técnica N° 1 Dr. Herminio Juan Quirós, de Colón, construyeron bancos de madera estilo canadiense en la sección Carpintería, destinados a la escuela N° 31 Pasito de las Piedras, de Colonia San José.\n\nEn total, construyeron cinco bancos. Tres de ellos fueron realizados a pedido de la escuela N° 31 Pasito de las Piedras, mientras que los otros dos quedarán en la institución técnica para uso de sus propios estudiantes.\n\nLa iniciativa de la institución, dependiente de la Dirección de Educación Técnico Profesional del Consejo General de Educación (CGE), permitió a los estudiantes poner en práctica los conocimientos técnicos adquiridos y desarrollar habilidades vinculadas con el trabajo en madera, a través de una propuesta que relaciona la formación en el taller con necesidades concretas de la comunidad educativa. El trabajo se desarrolló con el acompañamiento del profesor de carpintería, Leonardo Ramos.\n\nEn ese marco, la comunidad educativa de la escuela N° 31 expresó su agradecimiento por los bancos construidos y por la generosa donación de mano de obra realizada por los estudiantes, que contribuirá a mejorar los espacios de la institución.\n\nDesde la escuela técnica destacaron la satisfacción y el orgullo que representa para los estudiantes y docentes saber que los aprendizajes desarrollados en el aula y en el taller pueden convertirse en aportes valiosos para otras instituciones.\n\nLa experiencia pone en valor el trabajo en equipo, el compromiso y la solidaridad, y refleja cómo la formación técnica puede trascender las paredes del establecimiento educativo para generar vínculos de colaboración y contribuir con la comunidad.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-18T02:17:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
