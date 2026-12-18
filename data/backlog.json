@@ -261356,5 +261356,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82041",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos actualizó la normativa del servicio de transporte puerta a puerta",
+    "fecha": "2026-12-18",
+    "link": "https://portal.entrerios.gov.ar/noticias/82041",
+    "texto_original": "El Gobierno de Entre Ríos dispuso una actualización integral del régimen que regula la modalidad puerta a puerta de transporte de pasajeros. La medida busca adecuar las condiciones de prestación a la realidad actual, contemplando las necesidades de los usuarios, la sustentabilidad de las empresas y la seguridad del servicio.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-18T14:09:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82040",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Frigerio recorrió las obras de ampliación y adecuación de la Unidad Penal Nº 8 de Federal",
+    "fecha": "2026-12-18",
+    "link": "https://portal.entrerios.gov.ar/noticias/82040",
+    "texto_original": "El gobernador Rogelio Frigerio supervisó los trabajos que se ejecutan en la Unidad Penal Nº 8 de Federal, destinados a completar pabellones y adecuar espacios para visitas, sanidad, cocina y talleres. La obra cuenta con financiamiento provincial y tiene una inversión superior a los 1.300 millones de pesos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-18T14:09:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82035",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La Comisión Provincial de Turismo cerró el año con una agenda de trabajo compartida",
+    "fecha": "2026-12-18",
+    "link": "https://portal.entrerios.gov.ar/noticias/82035",
+    "texto_original": "La Comisión Provincial de Turismo (Coprotur) reunió a representantes de municipios y microrregiones para evaluar los avances en desarrollo y promoción turística y coordinar las acciones para la temporada de verano y 2027. La organización territorial y el trabajo conjunto entre los distintos niveles de gestión fueron ejes de la agenda.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-18T14:09:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82034",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entregaron maquinaria vial para tareas de conservación en caminos de la zonal Diamante",
+    "fecha": "2026-12-18",
+    "link": "https://portal.entrerios.gov.ar/noticias/82034",
+    "texto_original": "Se realizó en Costa Grande la entrega de equipos destinados a la zonal Diamante de la Dirección Provincial de Vialidad (DPV). Se trata de una motoniveladora, un camión regador, un rodillo compactador y otra motoniveladora. Las unidades reforzarán la transitabilidad de caminos rurales en el departamento.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-18T14:09:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
