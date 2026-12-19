@@ -264883,5 +264883,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82061",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos firmó convenios con Buenos Aires y Santa Fe para compensar saldos a favor de Ingresos Brutos",
+    "fecha": "2026-12-19",
+    "link": "https://portal.entrerios.gov.ar/noticias/82061",
+    "texto_original": "ATER firmó este viernes convenios con AGIP y API para avanzar en la implementación de un sistema de cooperación e intercambio de información tributaria. Se destaca especialmente un procedimiento de compensaciones para los contribuyentes de Ingresos Brutos bajo Convenio Multilateral con actividad en Entre Ríos, Santa Fe y Ciudad de Buenos Aires.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-19T17:23:13Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82060",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Comenzó la entrega de maquinarias y equipamiento vial en toda la provincia",
+    "fecha": "2026-12-19",
+    "link": "https://portal.entrerios.gov.ar/noticias/82060",
+    "texto_original": "En el marco de la recorrida del gobernador Rogelio Frigerio por el departamento Federal, comenzó esta semana la entrega de la más de 60 máquinas y equipamiento perteneciente a la Dirección Provincial de Vialidad (DPV) en la que se invirtió más de 15 mil millones de pesos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-19T17:23:13Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82059",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos promueve políticas públicas sustentables en el área de Salto Grande",
+    "fecha": "2026-12-19",
+    "link": "https://portal.entrerios.gov.ar/noticias/82059",
+    "texto_original": "La provincia convocó al Concurso de Méritos y Antecedentes del Proyecto de Conservación e Investigación del Dorado y Desarrollo Turístico en la Zona de Seguridad de la Represa Salto Grande.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-19T17:23:13Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82058",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Ya funciona la estación meteorológica de la escuela técnica de San Salvador",
+    "fecha": "2026-12-19",
+    "link": "https://portal.entrerios.gov.ar/noticias/82058",
+    "texto_original": "La escuela de educación técnica N° 45 Félix Bourren Meyer, de San Salvador, puso en funcionamiento una estación meteorológica automática provista por el proyecto Matteo. Los datos climáticos locales se registran en línea y ya son consultados por vecinos y medios de comunicación de la zona.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-19T17:23:13Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
