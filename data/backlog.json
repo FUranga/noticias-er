@@ -264939,5 +264939,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-ya-funciona-la-estacion-meteorologica-de-la-escuela-tecnica-de-san-salvador",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "Ya funciona la estación meteorológica de la escuela técnica de San Salvador",
+    "fecha": "2026-12-19",
+    "link": "https://cge.entrerios.gov.ar/2026/12/ya-funciona-la-estacion-meteorologica-de-la-escuela-tecnica-de-san-salvador/",
+    "texto_original": "La escuela de educación técnica N° 45 Félix Bourren Meyer, de San Salvador, puso en funcionamiento una estación meteorológica automática provista por el proyecto Matteo. Los datos climáticos locales se registran en línea y ya son consultados por vecinos y medios de comunicación de la zona.\n\n \n\nLa estación meteorológica automática permite registrar y generar información climática de la zona. El equipamiento forma parte del proyecto Matteo -impulsado mediante un convenio entre la Dirección General de Hidráulica y Obras Sanitarias y el Consejo General de Educación (CGE)-, que prevé instalar 17 estaciones automáticas en escuelas agrotécnicas de Entre Ríos, una por cada departamento.\n\n \n\nLa iniciativa se inscribe en el Plan de Ciencia Ciudadana de la Dirección Nacional de Política Hídrica y Coordinación Federal y del Consejo Hídrico Federal, con el objetivo de conformar una red de monitoreo y promover la participación de las comunidades educativas.\n\n \n\nLa incorporación de la herramienta surgió a partir de una propuesta de estudiantes de 5° año de la especialidad maestro mayor de obras (MMO), junto al docente y rector de la institución, dependiente de la Dirección de Educación Técnico Profesional del CGE.\n\n \n\nEl rector Martín Galeano explicó que esta primera etapa -que incluyó la instalación y conexión a una plataforma digital- representa el punto de partida de un proyecto con continuidad en el próximo ciclo lectivo. “La idea surgió de la necesidad de que los estudiantes de la especialidad maestro mayor de obras puedan contar con registros propios de lluvias, vientos y otras variables meteorológicas de la zona. De esta manera, al momento de diseñar y proyectar, podrán tener en cuenta datos concretos y certeros del lugar”, subrayó.\n\n \n\nGaleano adelantó que el año próximo se desarrollarán propuestas formativas con estudiantes del ciclo básico y superior orientadas al estudio del clima y a la construcción de un banco de datos local. “El año que viene queremos avanzar con el trabajo junto a los estudiantes, para que puedan involucrarse en el registro, la interpretación y el aprovechamiento de esos datos”.\n\n \n\nAsimismo, destacó que un canal de televisión local ya toma los registros mediante otra aplicación para elaborar sus pronósticos, lo que “demuestra el potencial de este proyecto”. Los datos generados por la estación quedan disponibles para la consulta pública en línea.\n\n \n\nDatos Metereológicos de San Salvador:\n\nhttps://www.wunderground.com/dashboard/pws/ISANSA87.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-19T17:54:16Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
