@@ -265037,5 +265037,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82067",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Alerta naranja para lunes y martes en Entre Ríos",
+    "fecha": "2026-12-20",
+    "link": "https://portal.entrerios.gov.ar/noticias/82067",
+    "texto_original": "El Servicio Meteorológico Nacional (SMN) emitió un alerta naranja para este lunes 21 de diciembre en todo el territorio provincial. En tanto, el martes 22 de diciembre departamentos del centro norte continuarán en la misma situación, pasando el centro sur de la provincia a alerta amarillo.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-20T23:59:19Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
