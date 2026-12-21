@@ -265953,5 +265953,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "boletinnac-352124",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ Aviso Oficial",
+    "fecha": "2026-12-21",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352124/20261221",
+    "texto_original": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA PARANÁ Aviso Oficial Fecha de Publicacion: 21/12/2026 División Aduana de Paraná sita en calle Güemes s/nro. Puerto Nuevo, Paraná, Entre Ríos , siendo aplicables las disposiciones de los artículos 1001º, 1004º, 1030º...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-21T23:27:42Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-2422573",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL PARANÁ Licitación Pública 12/2026",
+    "fecha": "2026-12-21",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422573/20261221",
+    "texto_original": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL PARANÁ Licitación Pública 12/2026 Fecha de Publicacion: 21/12/2026 Ramírez N.º 2.095, esquina Alte. Brown, de la ciudad de Paraná, provincia de Entre Ríos . SE ENCUENTRA A DISPOSICIÓN DE LOS SEÑORES OFERENTES EL ACTA DE EVALUACIÓN...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-21T23:27:42Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
