@@ -265051,5 +265051,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "empresa-rio-uruguay-seguros-rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais",
+    "fuente": "río uruguay seguros",
+    "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
+    "fecha": "2026-12-21",
+    "link": "https://riouruguayseguros.com/site/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
+    "texto_original": "RUS 68 años",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-21T06:37:38Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
   }
 ]
