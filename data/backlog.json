@@ -266219,5 +266219,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "datosabiertoser-declaraciones-juradas-de-funcionarios-de-iosper-2025-03-21",
+    "fuente": "Portal de Datos Abiertos de Entre Ríos",
+    "titulo": "Dataset actualizado: Declaraciones Juradas de funcionarios de IOSPER",
+    "fecha": "2025-03-21",
+    "link": "https://datos.entrerios.gov.ar/dataset/declaraciones-juradas-de-funcionarios-de-iosper",
+    "texto_original": "El criterio sugerido para la confección de las mismas ha sido considerar el avalúo fiscal de los bienes declarados al 11/12/23. En los casos que el declarante haya optado por otro criterio para la valuación, el mismo ha sido especificado en el campo \"Observaciones\" de la Declaración Jurada correspondiente.\n\nOrganización responsable: Instituto de Obra Social de la Provincia de Entre Ríos - IOSPER.\n\nIncluye 1 recurso(s) descargable(s).",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T18:41:54Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
