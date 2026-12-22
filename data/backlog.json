@@ -266983,5 +266983,47 @@
     "wp_edit_url": null,
     "motivo_descarte": null,
     "prioridad": "alta"
+  },
+  {
+    "id": "empresa-fepasa-felices-fiestas-fepasa",
+    "fuente": "fepasa",
+    "titulo": "Felices Fiestas FEPASA!!!",
+    "fecha": "2026-12-22",
+    "link": "https://fepasa.com.ar/felices-fiestas-fepasa/",
+    "texto_original": "Un año de cambios, una historia que sigue creciendo. Este año nos encuentra cerrando una etapa trascendental en la historia de FEPASA. Detrás de este camino hay mucho más que números y resultados. Hay decisiones, desafíos, esfuerzo y, sobre todo, personas que fueron parte de una construcción colectiva. Una huella que permanecerá en la historia […]",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-22T19:44:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "empresa-eriochem-eriochem-presente-en-dcat-week-2027",
+    "fuente": "eriochem",
+    "titulo": "ERIOCHEM PRESENTE EN DCAT WEEK 2027",
+    "fecha": "2026-12-22",
+    "link": "https://eriochem.com.ar/eriochem-presente-en-dcat-week-2027/",
+    "texto_original": "La entrada \nERIOCHEM PRESENTE EN DCAT WEEK 2027\n se publicó primero en \nERIOCHEM SA\n.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-22T19:44:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "empresa-iapser-seguros-de-entre-rios-al-pais-iapser-seguros-celebra-su-77-aniversario",
+    "fuente": "iapser seguros",
+    "titulo": "De Entre Ríos al país, IAPSER Seguros celebra su 77° aniversario",
+    "fecha": "2026-12-22",
+    "link": "https://iapserseguros.seg.ar/2026/12/22/de-entre-rios-al-pais-iapser-seguros-celebra-su-77-aniversario/",
+    "texto_original": "La aseguradora entrerriana conmemora un nuevo aniversario en un contexto de crecimiento, expansión federal y consolidación de su participación en el sector privado, con indicadores que superan la evolución del mercado asegurador nacional.\n\nLa empresa nació con el nombre de Instituto Autárquico Provincial del Seguro el 21 de diciembre de 1949, mediante la sanción de la Ley Provincial N° 3601. Su objetivo inicial fue brindar protección a los trabajadores y al patrimonio público Entre Ríos, extendiendo progresivamente sus coberturas a los particulares y acompañando el desarrollo económico de la provincia.\n\nA lo largo de su historia, la aseguradora brindó cobertura a grandes obras de infraestructura que transformaron la región, entre ellas el Túnel Subfluvial, el Complejo Hidroeléctrico de Salto Grande, la construcción de la nueva ciudad de Federación y los puentes internacionales que conectan Argentina con Uruguay. La experiencia adquirida en la cobertura de grandes riesgos le permitió ampliar su oferta de productos y servicios e incursionar en nuevos mercados a nivel nacional.\n\nEn la actualidad, IAPSER Seguros atraviesa una etapa de crecimiento y diversificación de su cartera. Este año inauguró unidades de negocios en Buenos Aires y Chubut, que se suman a las otras 7 provincias en las cuales ya tenía presencia. Además, la compañía registró un crecimiento interanual del 17,6% en este 2026, frente al 6% del mercado asegurador argentino. Asimismo, la participación del sector privado en su producción pasó del 33% al 44% en tan solo un año.\n\nCon más de 94.000 tomadores de seguros, 131.000 pólizas y contratos y una red de 1800 Productores Asesores de Seguros, la compañía celebra sus 77 años de historia en pleno crecimiento. La expansión territorial, la incorporación de herramientas digitales y el trabajo permanente en materia de prevención y responsabilidad social forman parte de los ejes sobre los cuales IAPSER edificó su presente y proyecta su futuro, siempre preservando su identidad entrerriana, el respaldo y la cercanía que lo caracterizan.\n\nLa entrada \nDe Entre Ríos al país, IAPSER Seguros celebra su 77° aniversario\n se publicó primero en \nIAPSER Seguros\n.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T19:45:49Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
