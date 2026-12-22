@@ -266079,5 +266079,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82093",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobierno provincial convocó a un Gabinete de Emergencia para coordinar la asistencia ante los daños del temporal",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82093",
+    "texto_original": "El gobernador Rogelio Frigerio suspendió la agenda prevista para encabezar una reunión de evaluación punto por punto sobre las consecuencias del fenómeno meteorológico. Se trabaja articuladamente entre la provincia, los municipios y organismos de asistencia para abordar la contingencia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T17:00:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82092",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos despliega un operativo conjunto para normalizar los servicios y asistir a las localidades afectadas por el temporal",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82092",
+    "texto_original": "El Gobierno de Entre Ríos sostiene el trabajo articulado con gobiernos locales para normalizar el suministro eléctrico y asistir a las zonas afectadas por el temporal. Los trabajos se enmarcan en el esquema escalonado de gestión del riesgo, el sistema de alertas tempranas y acciones preventivas iniciadas meses atrás frente al fenómeno climático.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T17:00:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82091",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Está disponible el analítico provisorio de la Credencial de Puntaje Digital para docentes de secundaria",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82091",
+    "texto_original": "El Consejo General de Educación (CGE), a través del Jurado de Concursos, habilitó la consulta del Analítico Provisorio de la Actualización de la Credencial de Puntaje Digital para docentes del nivel secundario y sus modalidades.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T17:00:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82090",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos refuerza los vínculos comerciales con Eslovenia",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82090",
+    "texto_original": "En el marco de los intercambios comerciales y culturales entre la provincia y la Unión Europea, el ministro de Desarrollo Económico, Guillermo Bernaudo, mantuvo una reunión con el investigador esloveno Dejan Valentincic.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T17:00:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
