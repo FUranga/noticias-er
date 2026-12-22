@@ -267067,5 +267067,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82095",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La provincia firmó el contrato para la construcción de 36 viviendas en Gualeguaychú",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82095",
+    "texto_original": "En el marco del programa Ahora Tu Hogar, el gobierno entrerriano, a través del Instituto Autárquico de Planeamiento y Vivienda (IAPV), rubricó el contrato para la construcción de 36 soluciones habitacionales en la ciudad de Gualeguaychú.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T21:54:38Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82094",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Enersa ya restableció el servicio a más de 100 mil usuarios y sigue trabajando de manera ininterrumpida",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82094",
+    "texto_original": "El temporal del lunes por la noche derribó árboles, postes y dañó líneas eléctricas en Entre Ríos. Todo el personal operativo, junto con contratistas y empresas asociadas, está abocado a la emergencia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-22T21:54:38Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
