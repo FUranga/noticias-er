@@ -267109,5 +267109,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82098",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El SMN actualizó las alertas meteorológicas para este martes, miércoles y jueves en Entre Ríos",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82098",
+    "texto_original": "El Servicio Meteorológico Nacional (SMN) elevó a naranja el nivel de alerta por fenómenos meteorológicos para la noche de este martes en 10 departamentos de la provincia, mientras que el resto estará bajo alerta amarilla. Además, emitió para este miércoles alerta naranja y para el jueves alerta amarillo que abarca a todo el territorio entrerriano.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T01:50:25Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82096",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobernador encabezó la presentación de la Supercopa Entre Ríos 2027",
+    "fecha": "2026-12-22",
+    "link": "https://portal.entrerios.gov.ar/noticias/82096",
+    "texto_original": "El gobernador Rogelio Frigerio encabezó la presentación de la Supercopa Entre Ríos 2027, una edición especial de la tradicional Copa Entre Ríos que celebrará los 40 años de historia de una competencia que se disputa de manera ininterrumpida desde 1986.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T01:50:25Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
