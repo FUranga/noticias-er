@@ -268001,5 +268001,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "boletinnac-352262",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "MINISTERIO DE ECONOMÍA Resolución 2200/2026",
+    "fecha": "2026-12-23",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352262/20261223",
+    "texto_original": "MINISTERIO DE ECONOMÍA Resolución 2200/2026 Fecha de Publicacion: 23/12/2026 RESOL-2026-2200-APN-MEC Piedra, Yape, La Puntilla, El Desmonte, Punta de Balastro, Andalhuala, Entre Ríos . Producciones afectadas: Vid, Nogal y frutales de pepita y carozo; Departamento...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T21:50:01Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-352260",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "MINISTERIO DE ECONOMÍA Resolución 2196/2026",
+    "fecha": "2026-12-23",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352260/20261223",
+    "texto_original": "MINISTERIO DE ECONOMÍA Resolución 2196/2026 Fecha de Publicacion: 23/12/2026 RESOL-2026-2196-APN-MEC Agropecuarios del 19 de noviembre de 2026, yCONSIDERANDO:Que la provincia de Entre Ríos presentó para su tratamiento el decreto provincial 3692 del 4 de noviembre...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T21:50:01Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-352326",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "GENDARMERÍA NACIONAL ARGENTINA Aviso Oficial",
+    "fecha": "2026-12-23",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352326/20261223",
+    "texto_original": "GENDARMERÍA NACIONAL ARGENTINA Aviso Oficial Fecha de Publicacion: 23/12/2026 EX-2026-04762327-APN-AGRUNRIOS#GNA, REGISTRO DE LA INACTIVA AGRUPACIÓN V “ ENTRE RÍOS ”, QUE EL SARGENTO (GRL-SEG) EDUARDO ANTONIO MATORRAS (MI: 34.863.134 –...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T21:50:01Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
