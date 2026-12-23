@@ -267249,5 +267249,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
+  },
+  {
+    "id": "dpver-recomiendan-transitar-con-precaucion-por-la-red-vial",
+    "fuente": "Dirección Provincial de Vialidad de Entre Ríos",
+    "titulo": "Recomiendan transitar con precaución por la red vial",
+    "fecha": "2026-12-23",
+    "link": "https://www.dpver.gov.ar/2026/12/23/recomiendan-transitar-con-precaucion-por-la-red-vial/",
+    "texto_original": "Desde la Dirección Provincial de Vialidad (DPV) se recomiendan transitar con precaución por rutas y caminos ante el desarrollo de tormentas de variada intensidad informado desde el Servicio Metereológico Nacional (SMN) que incluye precipitaciones, ráfagas de viento y ocasional caída de granizo. Ante aquel escenario algunas vías de comunicación sufrieron interrupciones parciales del tránsito como […]",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T17:33:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
