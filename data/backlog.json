@@ -267221,5 +267221,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "cge-citacion-84",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "CITACIÓN",
+    "fecha": "2026-12-23",
+    "link": "https://cge.entrerios.gov.ar/2026/12/citacion-84/",
+    "texto_original": "Supervisión Secundaria Zona XXIX Departamento Uruguay cita con carácter de\n\nURGENTE al Profesor Lizarza Luis Alcides por trámite de su interés. Asistir el día\n\nLunes 28 de diciembre del corriente a las 9 Hs, en el domicilio de 25 de Agosto 605.\n\nDIRECCIÓN DEPARTAMENTAL DE ESCUELAS\n\nC. del Uruguay, 23 de diciembre de 2026",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-23T16:46:56Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "cge-centro-de-educacion-fisica-no-3-prof-hugo-mario-la-nasa-102",
+    "fuente": "Consejo General de Educación de Entre Ríos",
+    "titulo": "Centro de Educación Física Nº 3 “Prof. Hugo Mario La Nasa”",
+    "fecha": "2026-12-23",
+    "link": "https://cge.entrerios.gov.ar/2026/12/centro-de-educacion-fisica-no-3-prof-hugo-mario-la-nasa-102/",
+    "texto_original": "La Rectoría del Centro de Educación Física Nº 3 “Prof. Hugo Mario La Nasa”,\n\nCUE: 3002857 de la ciudad de Concepción del Uruguay, Departamento Uruguay.\n\nConvoca a Concurso de adjudicación de horas cátedras por presentación de\n\nproyectos conforme a lo establecido en el Articulo N° 146 y 147 Resolución N°\n\n2300/22 C.G.E., en el marco del Acuerdo Paritario /Reglamento de Concursos\n\nResolución Ministerial Nº 783/12 M.T.\n\nLLAMADO A CONCURSO POR PRESENTACION DE PROYECTO\n\n“ACCIONES DE VERANO 2026/20027”\n\nNivel: Secundario\n\nInstancia de llamado: tercer llamado.\n\nLugar del concurso: C.E.F. Nº 3\n\n PROFESOR DE EDUCACIÓN FÍSICA.\n\n PROFESOR DE NIVEL INICIAL.\n\n PROFESOR AREA ESTÉTICO EXPRESIVA.\n\nLos docentes estarán a cargo de grupos de alumnos desde los 4 a 6 años en los\n\ncuales deberán presentar y desarrollar en sus proyectos actividades\n\nrecreativas/lúdicas con diferentes propuestas dirigidas a esa edad etaria; lo mismo\n\npara los grupos de alumnos de 7 a 12 años que abordarán en sus proyectos una\n\nde las siguientes disciplinas: Atletismo y actividades recreativas. Contar con\n\ndisponibilidad horaria para cubrir las 25 hs. que se le asignaran.\n\nBases y Requisitos: Proyecto Educativo.\n\nFormato de presentación del Proyecto.\n\nPresentar carpeta de antecedentes personales, títulos de base, certificaciones\n\ndocentes, y antecedentes laborales en la tarea que se concursa.\n\nEl proyecto debe presentarse en formato papel, foliado.\n\nLa carpeta de antecedentes conteniendo toda la documentación autenticada y\n\nordenada (Título, antecedentes y certificación de antigüedad docente).\n\n Fundamentación. –\n\n Objetivos específicos y Generales del Proyecto. –\n\n Estrategias Metodológicas. –\n\n Recursos: Humanos, didácticos, tecnológicos. –\n\n Infraestructura. –\n\n Cronograma. (actividades)\n\n Criterios de Evaluación. –\n\n2\n\n Conclusión. –\n\n Tiempo. –\n\n Resultados a lograr.\n\nLos aspirantes presentarán en el establecimiento educativo ubicado en calle Bvar.\n\nIrigoyen 396 de la localidad de Concepción del Uruguay del departamento\n\nUruguay provincia de Entre Ríos, Argentina; carpetas con Proyecto, D.N.I., título o\n\nconstancia de título en trámites legalizados y registrados en la dirección de\n\nRecursos Humanos del C.G.E, constancias de antigüedad en el nivel secundario\n\nde S.A.G.E., antecedentes culturales y laborales, todo debidamente foliado y\n\nautenticado. Los proyectos se recibirán en Secretaría hasta el martes 29 del\n\ncorriente mes, a las 12:00 h. La defensa oral de los proyectos se llevará a cabo el\n\nmiércoles 30, a las 9:00 hs.",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-23T16:46:56Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Gestion rutinaria de cargos docentes (concurso/interinato/suplencia/junta de clasificacion) -- filtro automatico de ruido estructural, ver pipeline/filtro_contenido_cge.py."
   }
 ]
