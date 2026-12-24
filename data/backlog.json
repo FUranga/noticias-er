@@ -268127,5 +268127,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82129",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Frigerio hizo un balance de gestión y ratificó las prioridades para 2027: obras, salarios y empleo",
+    "fecha": "2026-12-24",
+    "link": "https://portal.entrerios.gov.ar/noticias/82129",
+    "texto_original": "El gobernador Rogelio Frigerio realizó un balance de sus tres primeros años de gestión y destacó los avances en el ordenamiento del Estado, la infraestructura y la transparencia, pese a la caída de los ingresos provinciales. Para 2027, ratificó el compromiso de avanzar con las obras pendientes, recuperar el poder adquisitivo de los salarios públicos y generar condiciones para la creación de empleo privado.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T14:38:09Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82128",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El Gobierno de Entre Ríos anunció el cronograma de pagos de los haberes de diciembre",
+    "fecha": "2026-12-24",
+    "link": "https://portal.entrerios.gov.ar/noticias/82128",
+    "texto_original": "El Gobierno de Entre Ríos, a través del Ministerio de Economía y Servicios Públicos, informó que los haberes de diciembre de los trabajadores de la Administración Pública provincial se abonarán del lunes 4 al viernes 8 de enero, según el monto de los ingresos percibidos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T14:38:09Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82127",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El Gobierno Nacional declaró el estado de desastre agropecuario para explotaciones ganaderas y apícolas entrerrianas",
+    "fecha": "2026-12-24",
+    "link": "https://portal.entrerios.gov.ar/noticias/82127",
+    "texto_original": "Desde el Ministerio de Desarrollo Económico informaron sobre la publicación de la Resolución Nº 2196/26 por parte del Ministerio de Economía de la Nación, mediante la cual se declara el estado de emergencia agropecuaria para explotaciones ganaderas y apícolas afectadas por inundaciones en las zonas de islas y anegadizos de los departamentos de La Paz, Paraná, Diamante, Victoria, Gualeguay e Islas del Ibicuy.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T14:38:09Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82126",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Alumnos de una escuela agrotécnica realizaron un proyecto comunitario con adultos mayores",
+    "fecha": "2026-12-24",
+    "link": "https://portal.entrerios.gov.ar/noticias/82126",
+    "texto_original": "Alumnos de 6º año de la Escuela de Educación Agrotécnica (EEAT) N° 52 Manuel Bernard, de San José de Feliciano, llevaron adelante un proyecto de intervención sociocomunitaria en el Hogar de Adultos Mayores del Hospital Francisco Ramírez. La iniciativa promovió el encuentro intergeneracional y el compromiso de los jóvenes con su comunidad.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T14:38:09Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
