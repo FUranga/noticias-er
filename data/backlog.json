@@ -268686,5 +268686,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-352350",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD Resolución Sintetizada 1102/2026",
+    "fecha": "2026-12-24",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352350/20261224",
+    "texto_original": "ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD Resolución Sintetizada 1102/2026 Fecha de Publicacion: 24/12/2026 S.A.), la EMPRESA PROVINCIAL DE ENERGÍA DE CÓRDOBA (EPEC), ENERGÍA DE ENTRE RÍOS SOCIEDAD ANÓNIMA (ENERSA), la EMPRESA PROVINCIAL DE LA ENERGÍA DE SANTA...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T21:50:35Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-352381",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "GENDARMERÍA NACIONAL ARGENTINA Aviso Oficial",
+    "fecha": "2026-12-24",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352381/20261224",
+    "texto_original": "GENDARMERÍA NACIONAL ARGENTINA Aviso Oficial Fecha de Publicacion: 24/12/2026 EX-2026-04762327-APN-AGRUNRIOS#GNA, REGISTRO DE LA INACTIVA AGRUPACIÓN V “ ENTRE RÍOS ”, QUE EL SARGENTO (GRL-SEG) EDUARDO ANTONIO MATORRAS (MI: 34.863.134 –...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T21:50:35Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
