@@ -268672,5 +268672,19 @@
     "wp_edit_url": null,
     "motivo_descarte": null,
     "prioridad": "alta"
+  },
+  {
+    "id": "goberer-82130",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Emitieron alerta amarilla por tormentas para 15 departamentos de Entre Ríos",
+    "fecha": "2026-12-24",
+    "link": "https://portal.entrerios.gov.ar/noticias/82130",
+    "texto_original": "El Servicio Meteorológico Nacional (SMN) emitió una alerta amarilla por tormentas para este jueves en 15 departamentos de Entre Ríos, durante la tarde y la noche. Además, se prevén períodos de inestabilidad para el viernes y el sábado en distintos puntos de la provincia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-24T20:13:50Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
