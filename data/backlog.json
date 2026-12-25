@@ -268742,5 +268742,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82138",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Rigen alertas amarilla y naranja por tormentas fuertes en Entre Ríos durante este viernes y sábado",
+    "fecha": "2026-12-25",
+    "link": "https://portal.entrerios.gov.ar/noticias/82138",
+    "texto_original": "",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-25T23:25:10Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82137",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La provincia destinó fondos para que niños y adolescentes de residencias reciban regalos de navidad y reyes",
+    "fecha": "2026-12-25",
+    "link": "https://portal.entrerios.gov.ar/noticias/82137",
+    "texto_original": "El gobierno provincial, a través del Consejo Provincial del Niño, el Adolescente y la Familia (Copnaf), destinó más de 22,5 millones de pesos para que 501 chicos que viven en residencias socioeducativas y otros espacios de cuidado de Entre Ríos puedan recibir un regalo en estas fiestas.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-25T23:25:10Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
