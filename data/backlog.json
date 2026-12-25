@@ -268714,5 +268714,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82136",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El Coro Juvenil Escolar de San José llevó su música a los espacios públicos y compartió un mensaje de paz y esperanza",
+    "fecha": "2026-12-25",
+    "link": "https://portal.entrerios.gov.ar/noticias/82136",
+    "texto_original": "El Coro Juvenil Escolar de San José, dependiente del Consejo General de Educación (CGE), realizó presentaciones en distintos espacios públicos de la localidad, con un repertorio de villancicos tradicionales y una propuesta que busca acercar el canto coral a la comunidad.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-25T19:05:55Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82135",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Avanzan con las mejoras en la infraestructura sanitaria de la Escuela Faustino Suárez de Larroque",
+    "fecha": "2026-12-25",
+    "link": "https://portal.entrerios.gov.ar/noticias/82135",
+    "texto_original": "Con una inversión provincial de 48 millones de pesos y un plazo de ejecución de 60 días, se realizan mejoras en las instalaciones sanitarias del establecimiento, que cuenta con más de 300 estudiantes. Los trabajos permitirán optimizar los servicios y sumar un sanitario accesible para personas con movilidad reducida.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-25T19:05:55Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
