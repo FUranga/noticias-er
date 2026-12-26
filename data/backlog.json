@@ -268798,5 +268798,47 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82141",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "En Chajarí se ejecutan reparaciones y mejoras en la UENI El Principito",
+    "fecha": "2026-12-26",
+    "link": "https://portal.entrerios.gov.ar/noticias/82141",
+    "texto_original": "La obra cuenta con una inversión provincial de 30 millones de pesos y beneficiará a 150 niños del nivel inicial. Los trabajos incluyen la reparación de cielorrasos, la impermeabilización de cubiertas y mejoras generales para garantizar espacios más seguros y adecuados para la comunidad educativa.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-26T15:57:12Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82140",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La Escuela Puerto Nuevo sumó 14 nuevos Técnicos Constructores Navales",
+    "fecha": "2026-12-26",
+    "link": "https://portal.entrerios.gov.ar/noticias/82140",
+    "texto_original": "La Escuela de Educación Técnica N° 100 Puerto Nuevo, de Paraná, cuenta en 2026 con 14 nuevos egresados como Técnicos Constructores Navales. La institución se distingue por ofrecer una orientación exclusiva en la provincia. La formación contempla siete años de cursado con jornada completa y combina conocimientos teóricos con prácticas en talleres.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-26T15:57:12Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82139",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos incorporó tecnología de avanzada para fortalecer la seguridad transfusional",
+    "fecha": "2026-12-26",
+    "link": "https://portal.entrerios.gov.ar/noticias/82139",
+    "texto_original": "El Ministerio de Salud de Entre Ríos incorporó un nuevo autoanalizador para estudios de biología molecular en donantes de sangre, para el Programa Provincial de Hemoterapia (PPH). Se trata de un equipamiento de alta tecnología, único en la provincia, que representa un importante avance para fortalecer la seguridad y la calidad de los procesos vinculados a la transfusión de sangre.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-26T15:57:12Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
