@@ -273120,5 +273120,61 @@
       "paraná",
       "santa elena"
     ]
+  },
+  {
+    "id": "goberer-82146",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Enersa ya recuperó el servicio de la mayor parte de los casi 200 mil usuarios afectados por el temporal",
+    "fecha": "2026-12-27",
+    "link": "https://portal.entrerios.gov.ar/noticias/82146",
+    "texto_original": "Este domingo se trabaja en Paraná y en zonas rurales de distintos departamentos, donde quedan reparaciones pendientes y sectores sin acceso para equipos pesados.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-27T16:24:17Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82145",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El gobierno provincial monitorea de manera permanente la situación hídrica ante el fenómeno de El Niño",
+    "fecha": "2026-12-27",
+    "link": "https://portal.entrerios.gov.ar/noticias/82145",
+    "texto_original": "La Dirección Provincial de Defensa Civil, dependiente del Ministerio de Seguridad y Justicia de Entre Ríos, dio a conocer este domingo un nuevo informe de situación sobre el comportamiento de los cursos fluviales y la asistencia en las zonas ribereñas de la provincia. Se informó que la situación meteorológica es verde para toda la provincia. Se registran personas evacuadas y autoevacuadas en el territorio provincial.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-27T16:24:17Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82144",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Egresaron más de 150 personas de los talleres de formación profesional en Rosario del Tala",
+    "fecha": "2026-12-27",
+    "link": "https://portal.entrerios.gov.ar/noticias/82144",
+    "texto_original": "Un total de 156 personas recibieron sus diplomas tras completar los talleres de formación profesional del anexo de la Escuela de Educación Técnica N° 1 Dr. Osvaldo Magnasco, de Rosario del Tala. Las capacitaciones brindaron herramientas teóricas y prácticas para el desarrollo de oficios y habilidades vinculadas al trabajo y la producción.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-27T16:24:17Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82143",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Más de 3.000 estudiantes participaron durante 2026 del programa Kayak para Escuelas en el Parque Provincial Islas y Canales Verdes",
+    "fecha": "2026-12-27",
+    "link": "https://portal.entrerios.gov.ar/noticias/82143",
+    "texto_original": "La iniciativa, orientada a fortalecer el vínculo entre los jóvenes y el patrimonio natural; se desarrolló en el núcleo del Parque Natural Provincial Islas y Canales Verdes del Río Uruguay, ubicado en la zona de Colonia Elia, departamento Uruguay.  Este programa tiene lugar bajo el impulso estratégico de la Fundación Banco de Bosques, en convenio con el Consejo General de Educación (CGE) y el acompañamiento de la Secretaría de Ambiente.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-27T16:24:17Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
