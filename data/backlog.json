@@ -273964,5 +273964,19 @@
     "wp_edit_url": null,
     "motivo_descarte": null,
     "prioridad": "alta"
+  },
+  {
+    "id": "boletinnac-352411",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN Aviso Oficial",
+    "fecha": "2026-12-28",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352411/20261228",
+    "texto_original": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA COLÓN Aviso Oficial Fecha de Publicacion: 28/12/2026 Administrador Aduana de Colón - Aduana de Colón sita en Alejo Peyret 114 – COLÓN – ENTRE RÍOS ”.-Hugo Ramon Marsilli, Administrador de Aduana.e. 28/12/2026 N° 97417/26...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-29T00:51:31Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
