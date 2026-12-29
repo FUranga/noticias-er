@@ -273978,5 +273978,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82164",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "En Entre Ríos rige alerta naranja por tormentas para diez departamentos durante la mañana del miércoles",
+    "fecha": "2026-12-28",
+    "link": "https://portal.entrerios.gov.ar/noticias/82164",
+    "texto_original": "El Servicio Meteorológico Nacional (SMN) actualizó el pronóstico de alertas para Entre Ríos y anunció cambios en la previsión de tormentas para este miércoles 30 de diciembre. Diez departamentos estarán bajo alerta naranja durante la mañana, mientras que los restantes siete tendrán alerta amarilla. Además, se incorporó un período de alerta amarilla durante la madrugada.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-29T01:15:47Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
