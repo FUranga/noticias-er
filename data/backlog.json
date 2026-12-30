@@ -275818,5 +275818,61 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82210",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos recibe el año nuevo en familia y con amigos",
+    "fecha": "2026-12-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/82210",
+    "texto_original": "Cenas especiales, alojamientos con espacios recreativos, brindis con vinos entrerrianos y fiestas populares integran la propuesta turística de la provincia para el fin de semana largo del 31 de diciembre al 3 de enero.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-30T22:56:36Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82209",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Cafesg abrió las ofertas para ejecutar una obra de saneamiento en el barrio Golf Club de Concordia",
+    "fecha": "2026-12-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/82209",
+    "texto_original": "La Comisión Administradora para el Fondo Especial de Salto Grande (Cafesg) realizó la apertura de sobres correspondiente a la licitación pública Nº 18/2026, destinada a ejecutar la obra de completamiento de la red de cloacas, refuncionalización de estaciones de bombeo y lagunas de estabilización del barrio Golf Club, en la ciudad de Concordia.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-30T22:56:36Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82208",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Por voto unánime, el Superior Tribunal de Justicia respaldó al CGE y revocó un amparo en Aranguren",
+    "fecha": "2026-12-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/82208",
+    "texto_original": "El máximo tribunal entrerriano aceptó el planteo del Consejo General de Educación y la Fiscalía de Estado y dejó sin efecto la sentencia que obligaba a la Escuela Primaria N.º 102 17 de Agosto a ofrecer dos modalidades de cursado desde 2027. El cuerpo sostuvo que, al imponer ese esquema, el juez de primera instancia sustituyó el criterio de la autoridad educativa.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-30T22:56:36Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82207",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Un club de San José fue uno de los primeros en adherir a la Ley de Mecenazgo Deportivo",
+    "fecha": "2026-12-30",
+    "link": "https://portal.entrerios.gov.ar/noticias/82207",
+    "texto_original": "El Club Social y Deportivo San José es uno de los primeros clubes de Entre Ríos en utilizar la Ley Provincial de Mecenazgo Deportivo para impulsar una obra de infraestructura. Se trata de un proyecto de refacción integral del techo del estadio ciudad de San José, que demandará una inversión aproximada de 110 millones de pesos y permitirá mejorar las condiciones de uso y conservación de uno de los principales espacios deportivos de la institución.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-30T22:56:36Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
