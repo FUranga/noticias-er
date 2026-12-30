@@ -275804,5 +275804,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "boletinnac-352555",
+    "fuente": "Boletín Oficial de la República Argentina",
+    "titulo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SALTA Aviso Oficial",
+    "fecha": "2026-12-30",
+    "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352555/20261230",
+    "texto_original": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - ADUANA SALTA Aviso Oficial Fecha de Publicacion: 30/12/2026 : Miguel Angel AGÜERO – Mendoza.197-2023/68104-00001393-B1Rtte.: Facundo RIOS – Orán, Salta.- Dest.: Mario VILLCA – Mendoza.198-2023/48104-00001400-B1Rtte...",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-30T22:40:20Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
