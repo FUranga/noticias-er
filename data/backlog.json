@@ -275916,5 +275916,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
+  },
+  {
+    "id": "stjer-277073",
+    "fuente": "Superior Tribunal de Justicia de Entre Ríos",
+    "titulo": "",
+    "fecha": "2026-12-31",
+    "link": "https://www.jusentrerios.gov.ar/2026/12/277073/",
+    "texto_original": ".",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-31T10:05:43Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
