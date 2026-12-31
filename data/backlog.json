@@ -275902,5 +275902,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "empresa-fadel-la-revista-2026-edicion-n-28",
+    "fuente": "fadel",
+    "titulo": "La Revista - 2026 - Edición N° 28",
+    "fecha": "2026-12-30",
+    "link": "https://fadelsa.com.ar/la-revista-2026-edicion-n-28/",
+    "texto_original": "La Revista - 2026 - Edición N° 28",
+    "imagen_url": "",
+    "estado": "descartado",
+    "agregado_el": "2026-12-31T00:52:30Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": "Descripcion de producto/servicio sin hecho noticioso (filtro automatico de contenido no editorial)."
   }
 ]
