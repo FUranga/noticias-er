@@ -275930,5 +275930,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82213",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El CGE celebra los 60 años de la Dirección de Educación de Gestión Privada",
+    "fecha": "2026-12-31",
+    "link": "https://portal.entrerios.gov.ar/noticias/82213",
+    "texto_original": "Este 26 de diciembre se cumplieron seis décadas de la sanción de la Ley Nº 4.610 de 1966, hito fundacional de la actual Dirección de Educación de Gestión Privada (DEGP) del Consejo General de Educación (CGE). Su trayectoria puede comprenderse a través de cuatro grandes etapas históricas que moldearon su identidad dentro del sistema educativo provincial.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-31T11:19:44Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82212",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "El Ministerio de Salud recordó las claves para disfrutar de las celebraciones de fin de año de manera saludable",
+    "fecha": "2026-12-31",
+    "link": "https://portal.entrerios.gov.ar/noticias/82212",
+    "texto_original": "Ante la proximidad de las celebraciones de Año Nuevo, el Ministerio de Salud recuerda una serie de pautas para prevenir situaciones que puedan poner en riesgo la salud y el bienestar. Evitar el uso de pirotecnia, conservar adecuadamente los alimentos, moderar el consumo de alcohol y prestar especial atención a niñas, niños y personas mayores son algunas de las medidas que permiten disfrutar de estos encuentros de manera segura.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-31T11:19:44Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
