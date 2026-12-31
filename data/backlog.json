@@ -275958,5 +275958,19 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82214",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Toda la provincia se encuentra en una situación verde",
+    "fecha": "2026-12-31",
+    "link": "https://portal.entrerios.gov.ar/noticias/82214",
+    "texto_original": "Se informó este jueves 31 de diciembre que actualmente existe una situación verde para toda la provincia. La misma es emitida por el Sistema Meteorológico Nacional (SMN), y el Sistema Nacional de Alerta y Monitoreo de Emergencias (Siname), dependiente del Sistema Nacional para la Gestión Integral del Riesgo (Sinagir). Al momento se registran personas evacuadas y autoevacuadas en el territorio provincial. El gobierno entrerriano continúa con el monitoreo de la situación hídrica y meterorológica.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-31T18:54:02Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
