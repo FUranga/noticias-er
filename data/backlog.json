@@ -276467,5 +276467,19 @@
     "wp_edit_url": null,
     "motivo_descarte": null,
     "prioridad": "alta"
+  },
+  {
+    "id": "goberer-82215",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Defensa Civil asistió con materiales en Puerto Sánchez para reforzar la defensa ante la inundación",
+    "fecha": "2026-12-31",
+    "link": "https://portal.entrerios.gov.ar/noticias/82215",
+    "texto_original": "El organismo provincial trasladó 130 metros lineales de defensa y 200 bolsas elaboradas por el Servicio Penitenciario de Entre Ríos que fueron desplegadas por Defensa Civil del municipio de Paraná. En el operativo también participaron Bomberos Voluntarios.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2026-12-31T23:55:53Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
