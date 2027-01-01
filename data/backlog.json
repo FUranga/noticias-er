@@ -276509,5 +276509,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82219",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Provincia amplía el despliegue de recursos en Puerto Sánchez",
+    "fecha": "2027-01-01",
+    "link": "https://portal.entrerios.gov.ar/noticias/82219",
+    "texto_original": "Este viernes 1 de enero, el Gobierno de Entre Ríos lleva adelante un nuevo operativo en Puerto Sánchez, en la ciudad de Paraná, con el objetivo de reforzar las medidas de protección ante la creciente del río.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2027-01-01T20:49:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82217",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Salud destacó el trabajo de los equipos de hospitales en los primeros nacimientos del año",
+    "fecha": "2027-01-01",
+    "link": "https://portal.entrerios.gov.ar/noticias/82217",
+    "texto_original": "Los hospitales Centenario de Gualeguaychú, Delicia Concepción Masvernat de Concordia, Santa Rosa de Villaguay, Materno Infantil San Roque de Paraná, acompañaron los primeros nacimientos de 2027 en Entre Ríos. Desde el Ministerio de Salud se puso en valor el compromiso y la dedicación de los profesionales que recibieron a los recién nacidos.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2027-01-01T20:49:48Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
