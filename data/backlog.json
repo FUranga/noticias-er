@@ -276481,5 +276481,33 @@
     "procesado_el": null,
     "wp_edit_url": null,
     "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82211",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "La provincia invirtió más de 194 millones de pesos en equipamiento para el servicio de Neonatología del Hospital Masvernat",
+    "fecha": "2027-01-01",
+    "link": "https://portal.entrerios.gov.ar/noticias/82211",
+    "texto_original": "El Ministerio de Salud de Entre Ríos destinó nuevos recursos tecnológicos al servicio de Neonatología del Hospital Delicia Concepción Masvernat de Concordia, que permitirán mejorar las condiciones de atención de los recién nacidos que requieren cuidados especializados.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2027-01-01T13:10:26Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
+  },
+  {
+    "id": "goberer-82216",
+    "fuente": "Gobierno de Entre Rios - SEC. DE COMUNICACION Y PRENSA  - SECRETARIA GENERAL DE LA GOBERNACION - PODER EJECUTIVO",
+    "titulo": "Entre Ríos suma el cartón de fitosanitarios al circuito de economía circular con participación de cooperativas e industria local",
+    "fecha": "2027-01-01",
+    "link": "https://portal.entrerios.gov.ar/noticias/82216",
+    "texto_original": "Buscando consolidar su nuevo modelo de gestión ambiental, la provincia de Entre Ríos comenzará en 2027 a recuperar y reciclar las cajas de cartón utilizadas como embalaje de productos fitosanitarios. La iniciativa, aprobada por la Secretaría de Ambiente del mediante la Resolución Nº 1.689/2025, completó durante 2026 toda su etapa de preparación operativa junto a la asociación civil Campo Limpio; y sumará a recuperadores locales y a la industria papelera provincial para cerrar el ciclo productivo.",
+    "imagen_url": "",
+    "estado": "pendiente",
+    "agregado_el": "2027-01-01T13:10:26Z",
+    "procesado_el": null,
+    "wp_edit_url": null,
+    "motivo_descarte": null
   }
 ]
